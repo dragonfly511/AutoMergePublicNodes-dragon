@@ -1,42 +1,7 @@
 {
-  "updated_at": "2026-11-28 08:10:09",
+  "updated_at": "2026-11-28 20:25:52",
   "keep": 30,
   "runs": [
-    {
-      "timestamp": "2026-11-14 06:49:36",
-      "duration_sec": 271.6,
-      "nodes_raw": 103939,
-      "nodes_dedup": 34517,
-      "nodes_tcp_ok": 3000,
-      "nodes_real_ok": 82,
-      "nodes_verified_output": 15,
-      "nodes_global_output": 246,
-      "nodes_global_extra_from_cn_block": 1,
-      "real_test_errors": {
-        "204": 3,
-        "speed": 8,
-        "cn-block": 3,
-        "geo": 2,
-        "test_one_timeout": 14
-      },
-      "output_guard": {
-        "verified": {
-          "preserved": true,
-          "preserved_streak": 1,
-          "reason": "min_retain_ratio",
-          "previous_count": 15,
-          "proposed_count": 2,
-          "min_retain_ratio": 0.5
-        },
-        "global": {
-          "preserved": true,
-          "preserved_streak": 1,
-          "previous_count": 246,
-          "proposed_count": 83,
-          "min_retain_ratio": 0.5
-        }
-      }
-    },
     {
       "timestamp": "2026-11-14 18:23:58",
       "duration_sec": 272.6,
@@ -890,22 +855,37 @@
           "min_retain_ratio": 0.5
         }
       }
-    }
-  ],
-  "alerts": [
-    {
-      "type": "real_ok_drop_50pct",
-      "message": "real-test ok dropped from 251 to 124",
-      "previous": 251,
-      "current": 124
     },
     {
-      "type": "output_guard_preserved",
-      "message": "output shrink guard preserved previous files",
-      "prefixes": [
-        "verified",
-        "global"
-      ]
+      "timestamp": "2026-11-28 20:25:52",
+      "duration_sec": 262.9,
+      "nodes_raw": 98320,
+      "nodes_dedup": 33273,
+      "nodes_tcp_ok": 3000,
+      "nodes_real_ok": 218,
+      "nodes_verified_output": 18,
+      "nodes_global_output": 224,
+      "nodes_global_extra_from_cn_block": 6,
+      "real_test_errors": {
+        "204": 4,
+        "cn-block": 8,
+        "speed": 6,
+        "test_one_timeout": 42,
+        "geo": 2
+      },
+      "output_guard": {
+        "verified": {
+          "preserved": false,
+          "previous_count": 24,
+          "proposed_count": 18
+        },
+        "global": {
+          "preserved": false,
+          "previous_count": 254,
+          "proposed_count": 224
+        }
+      }
     }
-  ]
+  ],
+  "alerts": []
 }
