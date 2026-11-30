@@ -1,34 +1,7 @@
 {
-  "updated_at": "2026-11-29 20:47:52",
+  "updated_at": "2026-11-30 08:49:17",
   "keep": 30,
   "runs": [
-    {
-      "timestamp": "2026-11-15 06:53:29",
-      "duration_sec": 196.8,
-      "nodes_raw": 103236,
-      "nodes_dedup": 34528,
-      "nodes_tcp_ok": 3000,
-      "nodes_real_ok": 177,
-      "nodes_verified_output": 13,
-      "nodes_global_output": 177,
-      "nodes_global_extra_from_cn_block": 0,
-      "real_test_errors": {
-        "204": 11,
-        "test_one_timeout": 7
-      },
-      "output_guard": {
-        "verified": {
-          "preserved": false,
-          "previous_count": 13,
-          "proposed_count": 13
-        },
-        "global": {
-          "preserved": false,
-          "previous_count": 206,
-          "proposed_count": 177
-        }
-      }
-    },
     {
       "timestamp": "2026-11-15 19:02:55",
       "duration_sec": 250.0,
@@ -885,18 +858,36 @@
           "proposed_count": 216
         }
       }
+    },
+    {
+      "timestamp": "2026-11-30 08:49:17",
+      "duration_sec": 269.5,
+      "nodes_raw": 98032,
+      "nodes_dedup": 32940,
+      "nodes_tcp_ok": 3000,
+      "nodes_real_ok": 248,
+      "nodes_verified_output": 18,
+      "nodes_global_output": 251,
+      "nodes_global_extra_from_cn_block": 3,
+      "real_test_errors": {
+        "speed": 10,
+        "204": 3,
+        "cn-block": 7,
+        "test_one_timeout": 53
+      },
+      "output_guard": {
+        "verified": {
+          "preserved": false,
+          "previous_count": 14,
+          "proposed_count": 18
+        },
+        "global": {
+          "preserved": false,
+          "previous_count": 216,
+          "proposed_count": 251
+        }
+      }
     }
   ],
-  "alerts": [
-    {
-      "type": "verified_downtrend_4_runs",
-      "message": "verified output decreased for 4 consecutive runs",
-      "values": [
-        24,
-        18,
-        15,
-        14
-      ]
-    }
-  ]
+  "alerts": []
 }
