@@ -5,44 +5,44 @@
 | 指标 | 数值 |
 | --- | --- |
 | 版本 | 2.4.0 |
-| 更新时间 | 2026-11-30 08:49:17 |
-| 运行耗时 | 269.5s |
+| 更新时间 | 2026-12-01 02:46:15 |
+| 运行耗时 | 280.2s |
 | 订阅源总数 | 110 |
-| 健康订阅源 | 89 |
-| 原始节点 | 98032 |
-| 去重后节点 | 32940 |
+| 健康订阅源 | 88 |
+| 原始节点 | 98975 |
+| 去重后节点 | 33628 |
 | TCP 可达 | 3000 |
-| 真实可用 | 248 |
-| Verified 输出 | 18 |
-| Global 输出 | 251 |
-| All 输出 | 32940 |
+| 真实可用 | 329 |
+| Verified 输出 | 31 |
+| Global 输出 | 300 |
+| All 输出 | 33628 |
 
 ## 阶段耗时
 
 | 阶段 | 秒 |
 | --- | --- |
-| fetch | 6.3 |
-| geo | 1.1 |
-| tcp | 83.8 |
-| probe | 83.3 |
-| real_test | 61.1 |
-| china_check | 21.1 |
+| fetch | 6.6 |
+| geo | 1.5 |
+| tcp | 90.4 |
+| probe | 76.3 |
+| real_test | 62.7 |
+| china_check | 29.4 |
 | write_verified | 0.0 |
-| generate | 12.9 |
+| generate | 13.3 |
 
 ## 协议分布
 
 | 协议 | 数量 |
 | --- | --- |
-| vless | 56756 |
-| vmess | 20212 |
-| shadowsocks | 11162 |
-| trojan | 7514 |
-| hysteria2 | 1925 |
-| shadowsocksr | 154 |
-| http | 133 |
-| socks | 84 |
-| anytls | 45 |
+| vless | 57296 |
+| vmess | 20973 |
+| shadowsocks | 11331 |
+| trojan | 6698 |
+| hysteria2 | 2245 |
+| shadowsocksr | 148 |
+| http | 114 |
+| socks | 82 |
+| anytls | 41 |
 | hysteria | 33 |
 | tuic | 14 |
 
@@ -62,65 +62,68 @@
 
 | 评分 | 协议 | 延迟(ms) | 抖动(ms) | 延迟分 | 抖动分 | TCP分 | 协议历史分 | 来源历史分 | 来源 | 服务器 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 92.01 | hysteria2 | 244.0 | 17.5 | 22.13 | 14.34 | 3.26 | 14.0 | 19.28 | dragon | 66.94.121.46 |
-| 91.81 | hysteria2 | 288.2 | 3.9 | 21.11 | 14.85 | 3.67 | 14.0 | 19.28 | dragon | 172.87.24.53 |
-| 91.36 | shadowsocks | 221.3 | 2.4 | 22.65 | 14.91 | 6.63 | 11.89 | 19.28 | dragon | 173.244.56.9 |
-| 91.3 | shadowsocks | 218.8 | 1.6 | 22.71 | 14.94 | 6.48 | 11.89 | 19.28 | dragon | 173.244.56.6 |
-| 90.87 | shadowsocks | 208.1 | 15.9 | 22.96 | 14.4 | 6.84 | 11.89 | 19.28 | dragon | 95.215.201.18 |
-| 90.83 | shadowsocks | 215.6 | 2.0 | 22.79 | 14.92 | 6.45 | 11.89 | 19.28 | dragon | 169.197.142.68 |
-| 90.19 | shadowsocks | 257.0 | 1.8 | 21.83 | 14.93 | 6.76 | 11.89 | 19.28 | dragon | 23.150.152.38 |
-| 90.12 | shadowsocks | 183.3 | 4.3 | 23.53 | 14.84 | 6.58 | 11.89 | 19.28 | dragon | 216.105.168.18 |
-| 90.09 | shadowsocks | 257.9 | 2.0 | 21.81 | 14.92 | 6.69 | 11.89 | 19.28 | dragon | 137.184.89.151 |
-| 87.38 | hysteria2 | 322.9 | 0.2 | 20.3 | 14.99 | 3.16 | 14.0 | 19.28 | dragon | 206.189.229.48 |
-| 87.37 | shadowsocks | 262.9 | 0.8 | 21.69 | 14.97 | 3.54 | 11.89 | 19.28 | dragon | 156.146.38.170 |
-| 86.21 | shadowsocks | 301.4 | 14.2 | 20.8 | 14.47 | 6.77 | 11.89 | 19.28 | dragon | 108.181.9.202 |
-| 86.14 | shadowsocks | 277.9 | 16.1 | 21.35 | 14.4 | 6.27 | 11.89 | 19.28 | dragon | 149.22.95.183 |
-| 85.15 | shadowsocks | 272.9 | 0.9 | 21.46 | 14.97 | 3.57 | 11.89 | 19.28 | dragon | 108.181.88.2 |
-| 85.13 | shadowsocks | 260.6 | 0.2 | 21.75 | 14.99 | 3.56 | 11.89 | 19.28 | dragon | 156.146.38.168 |
-| 84.29 | shadowsocks | 312.6 | 0.8 | 20.54 | 14.97 | 6.47 | 11.89 | 19.28 | dragon | 38.128.66.32 |
-| 83.74 | shadowsocks | 418.6 | 2.1 | 18.09 | 14.92 | 3.56 | 11.89 | 19.28 | dragon | 156.146.38.169 |
-| 83.54 | shadowsocks | 340.2 | 1.0 | 19.9 | 14.96 | 6.31 | 11.89 | 19.28 | dragon | 45.86.51.18 |
-| 83.49 | shadowsocks | 346.6 | 1.3 | 19.76 | 14.95 | 6.25 | 11.89 | 19.28 | dragon | 37.19.198.160 |
-| 83.48 | shadowsocks | 340.5 | 0.4 | 19.89 | 14.99 | 6.32 | 11.89 | 19.28 | dragon | 169.197.140.247 |
+| 87.26 | vless | 261.6 | 1.0 | 21.72 | 14.96 | 8.36 | 8.57 | 17.24 | dragon | 216.227.161.95 |
+| 86.51 | shadowsocks | 252.4 | 1.6 | 21.94 | 14.94 | 6.81 | 11.73 | 17.24 | dragon | 173.244.56.9 |
+| 85.36 | shadowsocks | 237.2 | 3.3 | 22.29 | 14.88 | 3.22 | 11.73 | 17.24 | dragon | 156.146.38.169 |
+| 84.17 | shadowsocks | 261.2 | 30.0 | 21.73 | 13.88 | 4.89 | 11.73 | 17.24 | dragon | 95.215.201.18 |
+| 83.79 | shadowsocks | 286.7 | 1.3 | 21.14 | 14.95 | 4.71 | 11.73 | 17.24 | dragon | 137.184.89.151 |
+| 83.79 | hysteria2 | 291.7 | 1.4 | 21.03 | 14.95 | 2.94 | 12.0 | 17.24 | dragon | 206.189.229.48 |
+| 83.59 | shadowsocks | 262.3 | 2.6 | 21.71 | 14.9 | 6.61 | 11.73 | 17.24 | dragon | 169.197.142.68 |
+| 83.36 | vless | 345.5 | 0.3 | 19.78 | 14.99 | 8.39 | 8.57 | 17.24 | dragon | 5.34.178.120 |
+| 83.33 | shadowsocks | 230.4 | 1.1 | 22.45 | 14.96 | 6.65 | 11.73 | 17.24 | dragon | 216.105.168.18 |
+| 82.92 | shadowsocks | 294.0 | 0.2 | 20.97 | 14.99 | 4.73 | 11.73 | 17.24 | dragon | 185.215.132.9 |
+| 82.91 | shadowsocks | 421.8 | 1.3 | 18.01 | 14.95 | 6.8 | 11.73 | 17.24 | dragon | 149.40.57.133 |
+| 82.64 | shadowsocks | 311.4 | 4.6 | 20.57 | 14.83 | 4.76 | 11.73 | 17.24 | dragon | 193.151.160.18 |
+| 82.55 | shadowsocks | 305.3 | 4.5 | 20.71 | 14.83 | 4.75 | 11.73 | 17.24 | dragon | 45.86.51.18 |
+| 82.38 | shadowsocks | 310.5 | 2.2 | 20.59 | 14.92 | 4.61 | 11.73 | 17.24 | dragon | 37.19.198.160 |
+| 82.38 | shadowsocks | 351.7 | 7.7 | 19.64 | 14.71 | 3.06 | 11.73 | 17.24 | dragon | 156.146.38.168 |
+| 82.33 | shadowsocks | 302.7 | 0.7 | 20.77 | 14.98 | 4.62 | 11.73 | 17.24 | dragon | 138.197.89.234 |
+| 82.31 | vless | 459.3 | 1.1 | 17.14 | 14.96 | 8.47 | 8.57 | 17.24 | dragon | 185.95.231.156 |
+| 82.08 | shadowsocks | 303.9 | 2.0 | 20.74 | 14.92 | 4.64 | 11.73 | 17.24 | dragon | 185.230.230.18 |
+| 82.04 | shadowsocks | 308.8 | 1.4 | 20.63 | 14.95 | 4.76 | 11.73 | 17.24 | dragon | 169.197.140.247 |
+| 82.04 | shadowsocks | 362.1 | 10.8 | 19.4 | 14.6 | 3.07 | 11.73 | 17.24 | dragon | 108.181.88.2 |
 
 ## 来源质量排行
 
 | 来源 | 评分 | 通过率 | 测试数 | 解析节点 | 建议 |
 | --- | --- | --- | --- | --- | --- |
-| dragon | 0.862 | 0.784 | 305 | 10000 | prefer |
-| ermaozi | 0.375 | 1.0 | 3 | 427 | observe |
-| mheidari-all | 0.349 | 0.667 | 3 | 14114 | observe |
-| dragon2 | 0.335 | 1.0 | 1 | 10000 | observe |
-| xiaoji235-airport-v2ray-all | 0.335 | 1.0 | 1 | 6752 | observe |
-| dragon3 | 0.297 | 0.6 | 5 | 100 | observe |
-| tg-LonUp_M | 0.262 | 1.0 | 1 | 169 | observe |
-| 10ium-ScrapeCategorize-Vless | 0.255 | None | 0 | 4864 | observe |
-| MatinGhanbari-all-sub | 0.255 | None | 0 | 3997 | observe |
-| SoliSpirit-all | 0.255 | None | 0 | 11872 | observe |
+| dragon | 0.806 | 0.727 | 417 | 10000 | prefer |
+| mheidari-all | 0.784 | 0.929 | 14 | 14630 | prefer |
+| dragon3 | 0.404 | 1.0 | 4 | 100 | observe |
+| dragon2 | 0.401 | 0.571 | 7 | 10000 | observe |
+| Surfboard-tg-mixed | 0.349 | 0.667 | 3 | 8271 | observe |
+| ermaozi-get_subscribe | 0.27 | 1.0 | 1 | 365 | observe |
+| xiaoji235-airport-v2ray-all | 0.259 | 0.333 | 3 | 6752 | observe |
+| ripaojiedian-freenode | 0.256 | 1.0 | 1 | 20 | observe |
+| 10ium-ScrapeCategorize-Vless | 0.255 | None | 0 | 4881 | observe |
+| MatinGhanbari-all-sub | 0.255 | None | 0 | 3998 | observe |
+| SoliSpirit-all | 0.255 | None | 0 | 12252 | observe |
 | Surfboard-tg-vless | 0.255 | None | 0 | 5416 | observe |
-| barry-far-vless | 0.255 | None | 0 | 5597 | observe |
-| mahdibland-V2RayAggregator | 0.255 | None | 0 | 4457 | observe |
-| ninja-vless | 0.247 | None | 0 | 1791 | observe |
-| Au1rxx-base64 | 0.245 | None | 0 | 1751 | observe |
+| barry-far-vless | 0.255 | None | 0 | 5596 | observe |
+| mahdibland-V2RayAggregator | 0.255 | None | 0 | 4461 | observe |
+| Au1rxx-clash | 0.248 | None | 0 | 1830 | observe |
 
 ## 真实测试失败原因
 
 | 目标 | 原因 | 状态/值 | 数量 |
 | --- | --- | --- | --- |
-| test_one_timeout | 15.0s | - | 53 |
-| speed | TimeoutError | - | 6 |
-| speed | ClientOSError | - | 4 |
-| cn-block | TimeoutError | - | 4 |
-| cn-block | ClientOSError | - | 3 |
-| 204 | ClientOSError | - | 2 |
-| 204 | TimeoutError | - | 1 |
+| test_one_timeout | 15.0s | - | 94 |
+| speed | status | 403 | 23 |
+| speed | ClientOSError | - | 16 |
+| speed | TimeoutError | - | 7 |
+| geo | ClientOSError | - | 6 |
+| 204 | TimeoutError | - | 6 |
+| 204 | ProxyError | - | 3 |
+| cn-block | ClientOSError | - | 2 |
+| cn-block | TimeoutError | - | 2 |
+| speed | ProxyError | - | 1 |
 
 ## 输出保护
 
 | 前缀 | 是否保留旧输出 | 上一轮数量 | 本轮建议数量 | 保护比例 |
 | --- | --- | --- | --- | --- |
-| verified | False | 14 | 18 | - |
-| global | False | 216 | 251 | - |
+| verified | False | 18 | 31 | - |
+| global | False | 251 | 300 | - |
 
 ---
 

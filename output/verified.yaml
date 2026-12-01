@@ -2,207 +2,483 @@ mixed-port: 7890
 allow-lan: false
 mode: rule
 proxies:
-- name: '[581.2ms +/-0ms] SHADOWSOCKS | @PulseConfigs (…)'
-  server: 202.50.253.27
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '[283.4ms +/-3ms] 🔒'
+  server: 172.66.148.229
+  port: 8443
+  type: vless
+  uuid: 767b6340-96dc-4aa0-8013-a8af7513d920
   udp: true
-- name: '[587.6ms +/-0ms] SHADOWSOCKS | @PulseConfigs (…)'
-  server: 202.50.253.90
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  tls: true
+  servername: c7dabe95.proxy-978.pages.dev
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: c7dabe95.proxy-978.pages.dev
+- name: '[346.4ms +/-0ms] 🔒'
+  server: 104.26.4.157
+  port: 2083
+  type: vless
+  uuid: 767b6340-96dc-4aa0-8013-a8af7513d920
   udp: true
-- name: '[583.1ms +/-4ms] SHADOWSOCKS | @PulseConfigs (…)'
-  server: 202.50.253.72
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  tls: true
+  servername: c7dabe95.proxy-978.pages.dev
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: c7dabe95.proxy-978.pages.dev
+- name: '[320.4ms +/-0ms] 🔒'
+  server: 104.20.47.114
+  port: 8443
+  type: vless
+  uuid: 767b6340-96dc-4aa0-8013-a8af7513d920
   udp: true
-- name: '[581.1ms +/-0ms] SHADOWSOCKS | @PulseConfigs (…)'
-  server: 202.50.253.36
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  tls: true
+  servername: c7dabe95.proxy-978.pages.dev
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: c7dabe95.proxy-978.pages.dev
+- name: '[334.5ms +/-3ms] 🔒'
+  server: 38.47.116.125
+  port: 443
+  type: vless
+  uuid: 8fcbb453-717d-4b29-8645-7e195c8daa26
   udp: true
-- name: '[585.3ms +/-2ms] SHADOWSOCKS | @PulseConfigs (…)'
-  server: 202.50.253.63
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  tls: true
+  servername: xzf.wzs.cs.do
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /video/Q0QXGxJRFwkPQ0RFCg8YQFpWXkxYVVhIFV8TCwVbFlNTTwMOAUhRUlQWGRFdWENDRhcHVgUBUA==
+    headers:
+      Host: xzf.wzs.cs.do
+- name: '[375.2ms +/-3ms] vless-172.67.67.178'
+  server: 172.67.67.178
+  port: 443
+  type: vless
+  uuid: aebe5a70-0ca3-46ce-8208-8b5bab1346ce
   udp: true
-- name: '[592.8ms +/-0ms] SHADOWSOCKS | @PulseConfigs (…)'
-  server: 202.50.253.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  tls: true
+  servername: rAyAn-007.nAsTaRaN.DpDnS.OrG
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: rAyAn-007.nAsTaRaN.DpDnS.OrG
+- name: '[391.9ms +/-4ms] 172.67.71.122 - By q31r'
+  server: 172.67.71.122
+  port: 2087
+  type: vless
+  uuid: 767b6340-96dc-4aa0-8013-a8af7513d920
   udp: true
-- name: '[592.2ms +/-2ms] SHADOWSOCKS | @PulseConfigs (…)'
-  server: 202.50.253.99
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  tls: true
+  servername: c7dabe95.proxy-978.pages.dev
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: c7dabe95.proxy-978.pages.dev
+- name: '[550.2ms +/-0ms] 104.26.4.60 - By q31r'
+  server: 104.26.4.60
+  port: 2053
+  type: vless
+  uuid: 767b6340-96dc-4aa0-8013-a8af7513d920
   udp: true
-- name: '[587.2ms +/-4ms] SHADOWSOCKS | @PulseConfigs (…)'
+  tls: true
+  servername: c7dabe95.proxy-978.pages.dev
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: c7dabe95.proxy-978.pages.dev
+- name: '[554.6ms +/-1ms] 172.67.75.52 - By q31r'
+  server: 172.67.75.52
+  port: 2083
+  type: vless
+  uuid: 767b6340-96dc-4aa0-8013-a8af7513d920
+  udp: true
+  tls: true
+  servername: c7dabe95.proxy-978.pages.dev
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: c7dabe95.proxy-978.pages.dev
+- name: '[427.3ms +/-1ms] vless-104.24.30.89'
+  server: 104.24.30.89
+  port: 443
+  type: vless
+  uuid: aebe5a70-0ca3-46ce-8208-8b5bab1346ce
+  udp: true
+  tls: true
+  servername: rAyAn-007.nAsTaRaN.DpDnS.OrG
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: rayan-007.nastaran.dpdns.org
+- name: '[446.2ms +/-2ms] vless-104.24.31.89'
+  server: 104.24.31.89
+  port: 443
+  type: vless
+  uuid: aebe5a70-0ca3-46ce-8208-8b5bab1346ce
+  udp: true
+  tls: true
+  servername: rAyAn-007.nAsTaRaN.DpDnS.OrG
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: rayan-007.nastaran.dpdns.org
+- name: '[428.1ms +/-1ms] 🤹'
+  server: 104.18.85.29
+  port: 443
+  type: vless
+  uuid: 0c492b73-98de-4ad2-bbe9-eb25661d17ac
+  udp: true
+  tls: true
+  servername: byyzz.pages.dev
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /?proxyip=proxyip.oracle.cmliussss.net
+    headers:
+      Host: byyzz.pages.dev
+- name: '[494.3ms +/-1ms] 172.67.128.201 - By q31r'
+  server: 172.67.128.201
+  port: 443
+  type: vless
+  uuid: 65d3f9b3-d289-4a8e-9c87-90bba156de30
+  udp: true
+  tls: true
+  servername: ld.235231.xyz
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: ld.235231.xyz
+- name: '[397.0ms +/-0ms] 188.114.96.9 - By q31r'
+  server: 188.114.96.9
+  port: 443
+  type: vless
+  uuid: 2e305ebe-f6e6-4689-b32f-cd04ab5ff541
+  udp: true
+  tls: true
+  servername: idb8onmvbntuyt5t7t6cejfw8vlrb.pages.dev
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vl/9yvcoLdzdOXLUYfH7r5gwJhu1CHrj
+    headers:
+      Host: idb8onmvbntuyt5t7t6cejfw8vlrb.pages.dev
+- name: '[489.3ms +/-3ms] 172.67.219.189 - By q31r'
+  server: 172.67.219.189
+  port: 443
+  type: vless
+  uuid: d027b485-4e11-4485-9d0f-2ef1f1129eff
+  udp: true
+  tls: true
+  servername: cdn4.salamfox.ir
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /d027b485-4e11-4485-9d0f-2ef1f1129eff
+    headers:
+      Host: cdn4.salamfox.ir
+- name: '[451.3ms +/-3ms] 104.18.41.145 - By q31r'
+  server: 104.18.41.145
+  port: 443
+  type: vless
+  uuid: 4d945644-69ab-47e0-98b3-d43a6313135d
+  udp: true
+  tls: true
+  servername: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vl/SaXqikbSPA3ImtmZKAFin?ed=2560
+    headers:
+      Host: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
+- name: '[492.6ms +/-1ms] vless-172.64.88.98'
+  server: 172.64.88.98
+  port: 443
+  type: vless
+  uuid: afa524de-2b93-4be9-b846-6bc88d8a2ce1
+  udp: true
+  tls: true
+  servername: 1v5Vp5jsQ611A5dsm.PAges.dEV
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vl/fbo164EXEqNcjQ9WdWcK?ed=2560fp=chrome
+    headers:
+      Host: 1v5Vp5jsQ611A5dsm.PAges.dEV
+- name: '[477.4ms +/-1ms] 🔒'
+  server: 172.66.44.124
+  port: 8443
+  type: vless
+  uuid: b2f2f9f2-1864-48ea-839b-22815faff1f1
+  udp: true
+  tls: true
+  servername: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
+- name: 🇨🇦 [580.9ms +/-3ms] 美国_1130021266
+  server: 151.101.1.242
+  port: 443
+  type: vless
+  uuid: b0cf4078-96b8-4e11-80a8-0f9352565a16
+  udp: true
+  tls: true
+  servername: minimize-evenness.cdn-content.com
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: minimize-evenness.cdn-content.com
+- name: '[478.0ms +/-3ms] 104.26.0.1 - By q31r'
+  server: 104.26.0.1
+  port: 443
+  type: vless
+  uuid: e56059f1-5a1a-4d0a-a2d0-58ecb4eb2f3f
+  udp: true
+  tls: true
+  servername: ezaccess-project-f62c30.pages.dev
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /eyJqdW5rIjoiZWlPODVjTnhnaSIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
+    headers:
+      Host: ezaccess-project-f62c30.pages.dev
+- name: '[624.0ms +/-1ms] SHADOWSOCKS | @PulseConfigs (…)'
   server: 202.50.253.54
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[589.9ms +/-2ms] SHADOWSOCKS | @PulseConfigs (…)'
-  server: 202.50.253.45
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '[595.5ms +/-15ms] SHADOWSOCKS | @PulseConfigs(…)'
+- name: '[614.5ms +/-1ms] SHADOWSOCKS | @PulseConfigs (…)'
   server: 202.50.253.81
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[390.3ms +/-2ms] 4FreeIran-980fa79e9b'
-  server: 34.24.25.1
-  port: 443
-  type: hysteria2
-  password: 8dOHZ13sx33R1/PQbhTK/w==
-  sni: bing.com
-  skip-cert-verify: true
-- name: '[517.6ms +/-10ms] ProxyRift 270'
-  server: 47.254.143.169
-  port: 443
+- name: '[630.6ms +/-2ms] SHADOWSOCKS | @PulseConfigs (…)'
+  server: 202.50.253.18
+  port: 19999
   type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[851.3ms +/-3ms] 🇧🇪 SS+plugin · ЧС · 0105'
-  server: belgium.astroapps.io
-  port: 443
+- name: '[634.6ms +/-0ms] SHADOWSOCKS | @PulseConfigs (…)'
+  server: 202.50.253.63
+  port: 19999
   type: ss
-  cipher: chacha20-ietf-poly1305
-  password: c40d60d1c847e63098058c7524680f349c9042f932d8e79c
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[874.1ms +/-2ms] 🇩🇰 SS+plugin · ЧС · 0107'
-  server: denmark.astroapps.io
-  port: 443
+- name: '[639.9ms +/-2ms] SHADOWSOCKS | @PulseConfigs (…)'
+  server: 202.50.253.99
+  port: 19999
   type: ss
-  cipher: chacha20-ietf-poly1305
-  password: c917b96e084ea67a0f21031f1284f9ee9e1d837321ce6362
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[970.6ms +/-4ms] 🇪🇪 SS+plugin · ЧС · 0186'
-  server: estonia.astroapps.io
-  port: 443
+- name: '[671.1ms +/-0ms] SHADOWSOCKS | @PulseConfigs (…)'
+  server: 202.50.253.36
+  port: 19999
   type: ss
-  cipher: chacha20-ietf-poly1305
-  password: 104243d8a410f4e54013b7fdb57c4b688d929c7b5b89e86b
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[965.3ms +/-1ms] 🇧🇬 SS+plugin · ЧС · 0108'
-  server: bulgaria.astroapps.io
-  port: 443
+- name: '[662.4ms +/-0ms] SHADOWSOCKS | @PulseConfigs (…)'
+  server: 202.50.253.45
+  port: 19999
   type: ss
-  cipher: chacha20-ietf-poly1305
-  password: 5acf789dd7c2bf40a670a342800eff57003c2b164c3c8f53
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[611.2ms +/-121ms] 4Sarina-71c3e6a0fa'
-  server: 94.249.225.71
+- name: '[794.1ms +/-1ms] 172.67.155.222 - By q31r'
+  server: 172.67.155.222
   port: 443
-  type: hysteria2
-  password: 5fae7807-ade8-487e-94b5-7e4030c26b0f
-  sni: nl2.nuvoryxdata.com
-  skip-cert-verify: true
-- name: '[436.1ms +/-57ms] US'
-  server: 186.241.113.196
-  port: 24605
   type: vless
-  uuid: 38a3c008-b730-4b5c-b654-1a5453d24e8e
+  uuid: 82b279c6-5cba-3a96-f8bd-780a00000035
   udp: true
-  flow: xtls-rprx-vision
   tls: true
-  servername: gateway.icloud.com
+  servername: pi7ews-woj41w-7wx0gk.ho3ein13-3af.workers.dev
   skip-cert-verify: true
-  reality-opts:
-    public-key: OMw1bo_JwLG61eycCxczLlK4BUViVp4SHcD8eh2Aol4
-    short-id: 4ef4b7e137b38248
-  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: pi7ews-woj41w-7wx0gk.ho3ein13-3af.workers.dev
+- name: '[651.4ms +/-71ms] SHADOWSOCKS | @PulseConfigs(…)'
+  server: 202.50.253.72
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[618.9ms +/-4ms] 172.66.196.248 - By q31r'
+  server: 172.66.196.248
+  port: 443
+  type: vless
+  uuid: 87c467e9-f0af-4b03-8fbd-65fd375d3a26
+  udp: true
+  tls: true
+  servername: pmpmppm.pages.dev
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /?ed=2048
+    headers:
+      Host: pmpmppm.pages.dev
+- name: '[676.3ms +/-72ms] SHADOWSOCKS | @PulseConfigs(…)'
+  server: 202.50.253.27
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[722.0ms +/-2ms] 104.21.77.142 - By q31r'
+  server: 104.21.77.142
+  port: 2096
+  type: vless
+  uuid: b9ede7a5-5b4b-4aee-ac37-2c307e587e47
+  udp: true
+  tls: true
+  servername: courses.mftplus.qzz.io
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /eyJqdW5rIjoidVkzQm1ROUg4dyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
+    headers:
+      Host: courses.mftplus.qzz.io
 proxy-groups:
 - name: 🚀 Proxy
   type: select
   proxies:
   - ♻️ Auto
   - 其他
-  - '[581.2ms +/-0ms] SHADOWSOCKS | @PulseConfigs (…)'
-  - '[587.6ms +/-0ms] SHADOWSOCKS | @PulseConfigs (…)'
-  - '[583.1ms +/-4ms] SHADOWSOCKS | @PulseConfigs (…)'
-  - '[581.1ms +/-0ms] SHADOWSOCKS | @PulseConfigs (…)'
-  - '[585.3ms +/-2ms] SHADOWSOCKS | @PulseConfigs (…)'
-  - '[592.8ms +/-0ms] SHADOWSOCKS | @PulseConfigs (…)'
-  - '[592.2ms +/-2ms] SHADOWSOCKS | @PulseConfigs (…)'
-  - '[587.2ms +/-4ms] SHADOWSOCKS | @PulseConfigs (…)'
-  - '[589.9ms +/-2ms] SHADOWSOCKS | @PulseConfigs (…)'
-  - '[595.5ms +/-15ms] SHADOWSOCKS | @PulseConfigs(…)'
-  - '[390.3ms +/-2ms] 4FreeIran-980fa79e9b'
-  - '[517.6ms +/-10ms] ProxyRift 270'
-  - '[851.3ms +/-3ms] 🇧🇪 SS+plugin · ЧС · 0105'
-  - '[874.1ms +/-2ms] 🇩🇰 SS+plugin · ЧС · 0107'
-  - '[970.6ms +/-4ms] 🇪🇪 SS+plugin · ЧС · 0186'
-  - '[965.3ms +/-1ms] 🇧🇬 SS+plugin · ЧС · 0108'
-  - '[611.2ms +/-121ms] 4Sarina-71c3e6a0fa'
-  - '[436.1ms +/-57ms] US'
+  - '[283.4ms +/-3ms] 🔒'
+  - '[346.4ms +/-0ms] 🔒'
+  - '[320.4ms +/-0ms] 🔒'
+  - '[334.5ms +/-3ms] 🔒'
+  - '[375.2ms +/-3ms] vless-172.67.67.178'
+  - '[391.9ms +/-4ms] 172.67.71.122 - By q31r'
+  - '[550.2ms +/-0ms] 104.26.4.60 - By q31r'
+  - '[554.6ms +/-1ms] 172.67.75.52 - By q31r'
+  - '[427.3ms +/-1ms] vless-104.24.30.89'
+  - '[446.2ms +/-2ms] vless-104.24.31.89'
+  - '[428.1ms +/-1ms] 🤹'
+  - '[494.3ms +/-1ms] 172.67.128.201 - By q31r'
+  - '[397.0ms +/-0ms] 188.114.96.9 - By q31r'
+  - '[489.3ms +/-3ms] 172.67.219.189 - By q31r'
+  - '[451.3ms +/-3ms] 104.18.41.145 - By q31r'
+  - '[492.6ms +/-1ms] vless-172.64.88.98'
+  - '[477.4ms +/-1ms] 🔒'
+  - 🇨🇦 [580.9ms +/-3ms] 美国_1130021266
+  - '[478.0ms +/-3ms] 104.26.0.1 - By q31r'
+  - '[624.0ms +/-1ms] SHADOWSOCKS | @PulseConfigs (…)'
+  - '[614.5ms +/-1ms] SHADOWSOCKS | @PulseConfigs (…)'
+  - '[630.6ms +/-2ms] SHADOWSOCKS | @PulseConfigs (…)'
+  - '[634.6ms +/-0ms] SHADOWSOCKS | @PulseConfigs (…)'
+  - '[639.9ms +/-2ms] SHADOWSOCKS | @PulseConfigs (…)'
+  - '[671.1ms +/-0ms] SHADOWSOCKS | @PulseConfigs (…)'
+  - '[662.4ms +/-0ms] SHADOWSOCKS | @PulseConfigs (…)'
+  - '[794.1ms +/-1ms] 172.67.155.222 - By q31r'
+  - '[651.4ms +/-71ms] SHADOWSOCKS | @PulseConfigs(…)'
+  - '[618.9ms +/-4ms] 172.66.196.248 - By q31r'
+  - '[676.3ms +/-72ms] SHADOWSOCKS | @PulseConfigs(…)'
+  - '[722.0ms +/-2ms] 104.21.77.142 - By q31r'
 - name: ♻️ Auto
   type: url-test
   proxies:
-  - '[581.2ms +/-0ms] SHADOWSOCKS | @PulseConfigs (…)'
-  - '[587.6ms +/-0ms] SHADOWSOCKS | @PulseConfigs (…)'
-  - '[583.1ms +/-4ms] SHADOWSOCKS | @PulseConfigs (…)'
-  - '[581.1ms +/-0ms] SHADOWSOCKS | @PulseConfigs (…)'
-  - '[585.3ms +/-2ms] SHADOWSOCKS | @PulseConfigs (…)'
-  - '[592.8ms +/-0ms] SHADOWSOCKS | @PulseConfigs (…)'
-  - '[592.2ms +/-2ms] SHADOWSOCKS | @PulseConfigs (…)'
-  - '[587.2ms +/-4ms] SHADOWSOCKS | @PulseConfigs (…)'
-  - '[589.9ms +/-2ms] SHADOWSOCKS | @PulseConfigs (…)'
-  - '[595.5ms +/-15ms] SHADOWSOCKS | @PulseConfigs(…)'
-  - '[390.3ms +/-2ms] 4FreeIran-980fa79e9b'
-  - '[517.6ms +/-10ms] ProxyRift 270'
-  - '[851.3ms +/-3ms] 🇧🇪 SS+plugin · ЧС · 0105'
-  - '[874.1ms +/-2ms] 🇩🇰 SS+plugin · ЧС · 0107'
-  - '[970.6ms +/-4ms] 🇪🇪 SS+plugin · ЧС · 0186'
-  - '[965.3ms +/-1ms] 🇧🇬 SS+plugin · ЧС · 0108'
-  - '[611.2ms +/-121ms] 4Sarina-71c3e6a0fa'
-  - '[436.1ms +/-57ms] US'
+  - '[283.4ms +/-3ms] 🔒'
+  - '[346.4ms +/-0ms] 🔒'
+  - '[320.4ms +/-0ms] 🔒'
+  - '[334.5ms +/-3ms] 🔒'
+  - '[375.2ms +/-3ms] vless-172.67.67.178'
+  - '[391.9ms +/-4ms] 172.67.71.122 - By q31r'
+  - '[550.2ms +/-0ms] 104.26.4.60 - By q31r'
+  - '[554.6ms +/-1ms] 172.67.75.52 - By q31r'
+  - '[427.3ms +/-1ms] vless-104.24.30.89'
+  - '[446.2ms +/-2ms] vless-104.24.31.89'
+  - '[428.1ms +/-1ms] 🤹'
+  - '[494.3ms +/-1ms] 172.67.128.201 - By q31r'
+  - '[397.0ms +/-0ms] 188.114.96.9 - By q31r'
+  - '[489.3ms +/-3ms] 172.67.219.189 - By q31r'
+  - '[451.3ms +/-3ms] 104.18.41.145 - By q31r'
+  - '[492.6ms +/-1ms] vless-172.64.88.98'
+  - '[477.4ms +/-1ms] 🔒'
+  - 🇨🇦 [580.9ms +/-3ms] 美国_1130021266
+  - '[478.0ms +/-3ms] 104.26.0.1 - By q31r'
+  - '[624.0ms +/-1ms] SHADOWSOCKS | @PulseConfigs (…)'
+  - '[614.5ms +/-1ms] SHADOWSOCKS | @PulseConfigs (…)'
+  - '[630.6ms +/-2ms] SHADOWSOCKS | @PulseConfigs (…)'
+  - '[634.6ms +/-0ms] SHADOWSOCKS | @PulseConfigs (…)'
+  - '[639.9ms +/-2ms] SHADOWSOCKS | @PulseConfigs (…)'
+  - '[671.1ms +/-0ms] SHADOWSOCKS | @PulseConfigs (…)'
+  - '[662.4ms +/-0ms] SHADOWSOCKS | @PulseConfigs (…)'
+  - '[794.1ms +/-1ms] 172.67.155.222 - By q31r'
+  - '[651.4ms +/-71ms] SHADOWSOCKS | @PulseConfigs(…)'
+  - '[618.9ms +/-4ms] 172.66.196.248 - By q31r'
+  - '[676.3ms +/-72ms] SHADOWSOCKS | @PulseConfigs(…)'
+  - '[722.0ms +/-2ms] 104.21.77.142 - By q31r'
   url: https://www.gstatic.com/generate_204
   interval: 600
 - name: 其他
   type: url-test
   proxies:
-  - '[581.2ms +/-0ms] SHADOWSOCKS | @PulseConfigs (…)'
-  - '[587.6ms +/-0ms] SHADOWSOCKS | @PulseConfigs (…)'
-  - '[583.1ms +/-4ms] SHADOWSOCKS | @PulseConfigs (…)'
-  - '[581.1ms +/-0ms] SHADOWSOCKS | @PulseConfigs (…)'
-  - '[585.3ms +/-2ms] SHADOWSOCKS | @PulseConfigs (…)'
-  - '[592.8ms +/-0ms] SHADOWSOCKS | @PulseConfigs (…)'
-  - '[592.2ms +/-2ms] SHADOWSOCKS | @PulseConfigs (…)'
-  - '[587.2ms +/-4ms] SHADOWSOCKS | @PulseConfigs (…)'
-  - '[589.9ms +/-2ms] SHADOWSOCKS | @PulseConfigs (…)'
-  - '[595.5ms +/-15ms] SHADOWSOCKS | @PulseConfigs(…)'
-  - '[390.3ms +/-2ms] 4FreeIran-980fa79e9b'
-  - '[517.6ms +/-10ms] ProxyRift 270'
-  - '[851.3ms +/-3ms] 🇧🇪 SS+plugin · ЧС · 0105'
-  - '[874.1ms +/-2ms] 🇩🇰 SS+plugin · ЧС · 0107'
-  - '[970.6ms +/-4ms] 🇪🇪 SS+plugin · ЧС · 0186'
-  - '[965.3ms +/-1ms] 🇧🇬 SS+plugin · ЧС · 0108'
-  - '[611.2ms +/-121ms] 4Sarina-71c3e6a0fa'
-  - '[436.1ms +/-57ms] US'
+  - '[283.4ms +/-3ms] 🔒'
+  - '[346.4ms +/-0ms] 🔒'
+  - '[320.4ms +/-0ms] 🔒'
+  - '[334.5ms +/-3ms] 🔒'
+  - '[375.2ms +/-3ms] vless-172.67.67.178'
+  - '[391.9ms +/-4ms] 172.67.71.122 - By q31r'
+  - '[550.2ms +/-0ms] 104.26.4.60 - By q31r'
+  - '[554.6ms +/-1ms] 172.67.75.52 - By q31r'
+  - '[427.3ms +/-1ms] vless-104.24.30.89'
+  - '[446.2ms +/-2ms] vless-104.24.31.89'
+  - '[428.1ms +/-1ms] 🤹'
+  - '[494.3ms +/-1ms] 172.67.128.201 - By q31r'
+  - '[397.0ms +/-0ms] 188.114.96.9 - By q31r'
+  - '[489.3ms +/-3ms] 172.67.219.189 - By q31r'
+  - '[451.3ms +/-3ms] 104.18.41.145 - By q31r'
+  - '[492.6ms +/-1ms] vless-172.64.88.98'
+  - '[477.4ms +/-1ms] 🔒'
+  - '[478.0ms +/-3ms] 104.26.0.1 - By q31r'
+  - '[624.0ms +/-1ms] SHADOWSOCKS | @PulseConfigs (…)'
+  - '[614.5ms +/-1ms] SHADOWSOCKS | @PulseConfigs (…)'
+  - '[630.6ms +/-2ms] SHADOWSOCKS | @PulseConfigs (…)'
+  - '[634.6ms +/-0ms] SHADOWSOCKS | @PulseConfigs (…)'
+  - '[639.9ms +/-2ms] SHADOWSOCKS | @PulseConfigs (…)'
+  - '[671.1ms +/-0ms] SHADOWSOCKS | @PulseConfigs (…)'
+  - '[662.4ms +/-0ms] SHADOWSOCKS | @PulseConfigs (…)'
+  - '[794.1ms +/-1ms] 172.67.155.222 - By q31r'
+  - '[651.4ms +/-71ms] SHADOWSOCKS | @PulseConfigs(…)'
+  - '[618.9ms +/-4ms] 172.66.196.248 - By q31r'
+  - '[676.3ms +/-72ms] SHADOWSOCKS | @PulseConfigs(…)'
+  - '[722.0ms +/-2ms] 104.21.77.142 - By q31r'
   url: https://www.gstatic.com/generate_204
   interval: 600
 dns:
