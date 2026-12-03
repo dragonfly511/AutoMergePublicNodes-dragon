@@ -1,35 +1,7 @@
 {
-  "updated_at": "2026-12-02 03:13:26",
+  "updated_at": "2026-12-03 07:57:46",
   "keep": 30,
   "runs": [
-    {
-      "timestamp": "2026-11-16 22:24:58",
-      "duration_sec": 218.4,
-      "nodes_raw": 103358,
-      "nodes_dedup": 35002,
-      "nodes_tcp_ok": 3000,
-      "nodes_real_ok": 229,
-      "nodes_verified_output": 19,
-      "nodes_global_output": 230,
-      "nodes_global_extra_from_cn_block": 1,
-      "real_test_errors": {
-        "204": 5,
-        "cn-block": 1,
-        "test_one_timeout": 14
-      },
-      "output_guard": {
-        "verified": {
-          "preserved": false,
-          "previous_count": 12,
-          "proposed_count": 19
-        },
-        "global": {
-          "preserved": false,
-          "previous_count": 229,
-          "proposed_count": 230
-        }
-      }
-    },
     {
       "timestamp": "2026-11-17 08:13:34",
       "duration_sec": 213.2,
@@ -887,7 +859,48 @@
           "proposed_count": 257
         }
       }
+    },
+    {
+      "timestamp": "2026-12-03 07:57:46",
+      "duration_sec": 281.6,
+      "nodes_raw": 98604,
+      "nodes_dedup": 35628,
+      "nodes_tcp_ok": 3000,
+      "nodes_real_ok": 134,
+      "nodes_verified_output": 16,
+      "nodes_global_output": 135,
+      "nodes_global_extra_from_cn_block": 1,
+      "real_test_errors": {
+        "cn-block": 4,
+        "204": 2,
+        "geo": 5,
+        "speed": 2,
+        "test_one_timeout": 26
+      },
+      "output_guard": {
+        "verified": {
+          "preserved": true,
+          "preserved_streak": 1,
+          "reason": "min_retain_ratio",
+          "previous_count": 16,
+          "proposed_count": 7,
+          "min_retain_ratio": 0.5
+        },
+        "global": {
+          "preserved": false,
+          "previous_count": 257,
+          "proposed_count": 135
+        }
+      }
     }
   ],
-  "alerts": []
+  "alerts": [
+    {
+      "type": "output_guard_preserved",
+      "message": "output shrink guard preserved previous files",
+      "prefixes": [
+        "verified"
+      ]
+    }
+  ]
 }
