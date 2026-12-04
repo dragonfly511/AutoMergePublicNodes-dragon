@@ -2,210 +2,160 @@ mixed-port: 7890
 allow-lan: false
 mode: rule
 proxies:
-- name: '[336.9ms +/-4ms] Rose | VLESS | 1525'
-  server: 104.24.154.5
-  port: 8443
-  type: vless
-  uuid: bc591bd5-3fc9-9f3e-b194-939100000004
-  udp: true
-  tls: true
-  servername: flow-turbo-727.deloy10120.workers.dev
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: flow-turbo-727.deloy10120.workers.dev
-- name: '[427.5ms +/-4ms] Rose | VLESS | 3113'
-  server: 172.66.47.56
+- name: '[275.1ms +/-2ms] US'
+  server: 172.235.51.71
   port: 443
   type: vless
-  uuid: 3dc83518-4002-485e-a066-d3bbcaaa2b2e
+  uuid: 3c17ead6-201a-4fba-8246-6327b911a1be
   udp: true
   tls: true
-  servername: k9-85j.pages.dev
+  servername: itunes.apple.com
   skip-cert-verify: true
+  reality-opts:
+    public-key: rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8
+    short-id: 4bf84b30
+  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /
-    headers:
-      Host: k9-85j.pages.dev
-- name: '[594.1ms +/-1ms] 4Kian-e37e74f0be'
-  server: 31.77.142.22
+    path: /ws
+    headers: {}
+- name: '[336.4ms +/-2ms] US'
+  server: 172.236.241.130
   port: 443
-  type: hysteria2
-  password: d283bbfe-d5cd-4576-bc1a-630a7a5ad829
-  sni: footerbalance.lucheeebezlimitnoekino.stream
+  type: vless
+  uuid: 21117a67-21c2-4e2a-ba8f-bc49e23b0ae8
+  udp: true
+  tls: true
+  servername: itunes.apple.com
   skip-cert-verify: true
-- name: '[671.1ms +/-1ms] 🇮🇹IT-202.50.253.45-0156'
-  server: 202.50.253.45
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '[671.6ms +/-1ms] 🇮🇹IT-202.50.253.18-0154'
-  server: 202.50.253.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '[676.5ms +/-1ms] 🇮🇹IT-202.50.253.81-0173'
-  server: 202.50.253.81
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '[683.3ms +/-0ms] 🇮🇹IT-202.50.253.99-0139'
+  reality-opts:
+    public-key: ibi0jOH5SfYhh7ycxdBrqq5oN4ajN3-dNiHKWC2VYWs
+    short-id: 51ecfe9e
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers: {}
+- name: '[611.5ms +/-0ms] 🇮🇹 [481.2ms +/-3ms] shadowso(…)'
   server: 202.50.253.99
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[678.7ms +/-1ms] 🇮🇹IT-202.50.253.63-0159'
-  server: 202.50.253.63
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '[686.2ms +/-1ms] 🇮🇹IT-202.50.253.54-0147'
-  server: 202.50.253.54
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '[686.2ms +/-1ms] 🇮🇹IT-202.50.253.90-0129'
-  server: 202.50.253.90
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '[683.1ms +/-2ms] 🇮🇹IT-202.50.253.36-0152'
+- name: '[619.0ms +/-1ms] 🇮🇹 [484.1ms +/-1ms] shadowso(…)'
   server: 202.50.253.36
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[903.8ms +/-2ms] Rose | TROJAN | 5755'
-  server: 172.64.152.234
-  port: 443
-  type: trojan
-  password: 558e3e91-0ffa-4180-9386-5813fa7c3cb1
-  sni: pz333.pzmike.dpdns.org
-  skip-cert-verify: true
-  udp: true
-  network: ws
-  ws-opts:
-    path: /?ed=2048
-    headers:
-      Host: pz333.pzmike.dpdns.org
-- name: 🇨🇦 [541.6ms +/-5ms] Rose | VLESS | 2618
-  server: 188.114.98.112
-  port: 80
-  type: vless
-  uuid: 0991a0c4-0ee5-4213-af89-7ad589f853f3
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: elenaaaaaaaaaa.cloudns.pro.
-- name: '[665.8ms +/-0ms] ss-202.50.253.72'
-  server: 202.50.253.72
+- name: '[629.5ms +/-1ms] 🇮🇹 [480.8ms +/-1ms] shadowso(…)'
+  server: 202.50.253.18
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[675.9ms +/-1ms] ss-202.50.253.27'
+- name: '[633.7ms +/-2ms] 🇮🇹 [477.2ms +/-2ms] 🇮🇹'
   server: 202.50.253.27
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[838.1ms +/-1ms] Rose | VLESS | 1483'
-  server: 172.67.167.179
-  port: 443
-  type: vless
-  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
+- name: '[636.3ms +/-2ms] 🇮🇹 [484.6ms +/-2ms] shadowso(…)'
+  server: 202.50.253.63
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  servername: xstack.mahanfixe.workers.dev
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /xiron
-    headers:
-      Host: xstack.mahanfixe.workers.dev
+- name: '[629.3ms +/-2ms] 🇮🇹 [485.0ms +/-3ms] shadowso(…)'
+  server: 202.50.253.90
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[627.5ms +/-0ms] 🇮🇹 [524.7ms +/-1ms] shadowso(…)'
+  server: 202.50.253.45
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[643.2ms +/-7ms] 🇮🇹 [493.2ms +/-43ms] shadows(…)'
+  server: 202.50.253.72
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[626.7ms +/-1ms] SHADOWSOCKS | @PulseConfigs (…)'
+  server: 202.50.253.54
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[629.5ms +/-8ms] SHADOWSOCKS | @PulseConfigs (…)'
+  server: 202.50.253.81
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: 🚀 Proxy
   type: select
   proxies:
   - ♻️ Auto
   - 其他
-  - '[336.9ms +/-4ms] Rose | VLESS | 1525'
-  - '[427.5ms +/-4ms] Rose | VLESS | 3113'
-  - '[594.1ms +/-1ms] 4Kian-e37e74f0be'
-  - '[671.1ms +/-1ms] 🇮🇹IT-202.50.253.45-0156'
-  - '[671.6ms +/-1ms] 🇮🇹IT-202.50.253.18-0154'
-  - '[676.5ms +/-1ms] 🇮🇹IT-202.50.253.81-0173'
-  - '[683.3ms +/-0ms] 🇮🇹IT-202.50.253.99-0139'
-  - '[678.7ms +/-1ms] 🇮🇹IT-202.50.253.63-0159'
-  - '[686.2ms +/-1ms] 🇮🇹IT-202.50.253.54-0147'
-  - '[686.2ms +/-1ms] 🇮🇹IT-202.50.253.90-0129'
-  - '[683.1ms +/-2ms] 🇮🇹IT-202.50.253.36-0152'
-  - '[903.8ms +/-2ms] Rose | TROJAN | 5755'
-  - 🇨🇦 [541.6ms +/-5ms] Rose | VLESS | 2618
-  - '[665.8ms +/-0ms] ss-202.50.253.72'
-  - '[675.9ms +/-1ms] ss-202.50.253.27'
-  - '[838.1ms +/-1ms] Rose | VLESS | 1483'
+  - '[275.1ms +/-2ms] US'
+  - '[336.4ms +/-2ms] US'
+  - '[611.5ms +/-0ms] 🇮🇹 [481.2ms +/-3ms] shadowso(…)'
+  - '[619.0ms +/-1ms] 🇮🇹 [484.1ms +/-1ms] shadowso(…)'
+  - '[629.5ms +/-1ms] 🇮🇹 [480.8ms +/-1ms] shadowso(…)'
+  - '[633.7ms +/-2ms] 🇮🇹 [477.2ms +/-2ms] 🇮🇹'
+  - '[636.3ms +/-2ms] 🇮🇹 [484.6ms +/-2ms] shadowso(…)'
+  - '[629.3ms +/-2ms] 🇮🇹 [485.0ms +/-3ms] shadowso(…)'
+  - '[627.5ms +/-0ms] 🇮🇹 [524.7ms +/-1ms] shadowso(…)'
+  - '[643.2ms +/-7ms] 🇮🇹 [493.2ms +/-43ms] shadows(…)'
+  - '[626.7ms +/-1ms] SHADOWSOCKS | @PulseConfigs (…)'
+  - '[629.5ms +/-8ms] SHADOWSOCKS | @PulseConfigs (…)'
 - name: ♻️ Auto
   type: url-test
   proxies:
-  - '[336.9ms +/-4ms] Rose | VLESS | 1525'
-  - '[427.5ms +/-4ms] Rose | VLESS | 3113'
-  - '[594.1ms +/-1ms] 4Kian-e37e74f0be'
-  - '[671.1ms +/-1ms] 🇮🇹IT-202.50.253.45-0156'
-  - '[671.6ms +/-1ms] 🇮🇹IT-202.50.253.18-0154'
-  - '[676.5ms +/-1ms] 🇮🇹IT-202.50.253.81-0173'
-  - '[683.3ms +/-0ms] 🇮🇹IT-202.50.253.99-0139'
-  - '[678.7ms +/-1ms] 🇮🇹IT-202.50.253.63-0159'
-  - '[686.2ms +/-1ms] 🇮🇹IT-202.50.253.54-0147'
-  - '[686.2ms +/-1ms] 🇮🇹IT-202.50.253.90-0129'
-  - '[683.1ms +/-2ms] 🇮🇹IT-202.50.253.36-0152'
-  - '[903.8ms +/-2ms] Rose | TROJAN | 5755'
-  - 🇨🇦 [541.6ms +/-5ms] Rose | VLESS | 2618
-  - '[665.8ms +/-0ms] ss-202.50.253.72'
-  - '[675.9ms +/-1ms] ss-202.50.253.27'
-  - '[838.1ms +/-1ms] Rose | VLESS | 1483'
+  - '[275.1ms +/-2ms] US'
+  - '[336.4ms +/-2ms] US'
+  - '[611.5ms +/-0ms] 🇮🇹 [481.2ms +/-3ms] shadowso(…)'
+  - '[619.0ms +/-1ms] 🇮🇹 [484.1ms +/-1ms] shadowso(…)'
+  - '[629.5ms +/-1ms] 🇮🇹 [480.8ms +/-1ms] shadowso(…)'
+  - '[633.7ms +/-2ms] 🇮🇹 [477.2ms +/-2ms] 🇮🇹'
+  - '[636.3ms +/-2ms] 🇮🇹 [484.6ms +/-2ms] shadowso(…)'
+  - '[629.3ms +/-2ms] 🇮🇹 [485.0ms +/-3ms] shadowso(…)'
+  - '[627.5ms +/-0ms] 🇮🇹 [524.7ms +/-1ms] shadowso(…)'
+  - '[643.2ms +/-7ms] 🇮🇹 [493.2ms +/-43ms] shadows(…)'
+  - '[626.7ms +/-1ms] SHADOWSOCKS | @PulseConfigs (…)'
+  - '[629.5ms +/-8ms] SHADOWSOCKS | @PulseConfigs (…)'
   url: https://www.gstatic.com/generate_204
   interval: 600
 - name: 其他
   type: url-test
   proxies:
-  - '[336.9ms +/-4ms] Rose | VLESS | 1525'
-  - '[427.5ms +/-4ms] Rose | VLESS | 3113'
-  - '[594.1ms +/-1ms] 4Kian-e37e74f0be'
-  - '[671.1ms +/-1ms] 🇮🇹IT-202.50.253.45-0156'
-  - '[671.6ms +/-1ms] 🇮🇹IT-202.50.253.18-0154'
-  - '[676.5ms +/-1ms] 🇮🇹IT-202.50.253.81-0173'
-  - '[683.3ms +/-0ms] 🇮🇹IT-202.50.253.99-0139'
-  - '[678.7ms +/-1ms] 🇮🇹IT-202.50.253.63-0159'
-  - '[686.2ms +/-1ms] 🇮🇹IT-202.50.253.54-0147'
-  - '[686.2ms +/-1ms] 🇮🇹IT-202.50.253.90-0129'
-  - '[683.1ms +/-2ms] 🇮🇹IT-202.50.253.36-0152'
-  - '[903.8ms +/-2ms] Rose | TROJAN | 5755'
-  - '[665.8ms +/-0ms] ss-202.50.253.72'
-  - '[675.9ms +/-1ms] ss-202.50.253.27'
-  - '[838.1ms +/-1ms] Rose | VLESS | 1483'
+  - '[275.1ms +/-2ms] US'
+  - '[336.4ms +/-2ms] US'
+  - '[611.5ms +/-0ms] 🇮🇹 [481.2ms +/-3ms] shadowso(…)'
+  - '[619.0ms +/-1ms] 🇮🇹 [484.1ms +/-1ms] shadowso(…)'
+  - '[629.5ms +/-1ms] 🇮🇹 [480.8ms +/-1ms] shadowso(…)'
+  - '[633.7ms +/-2ms] 🇮🇹 [477.2ms +/-2ms] 🇮🇹'
+  - '[636.3ms +/-2ms] 🇮🇹 [484.6ms +/-2ms] shadowso(…)'
+  - '[629.3ms +/-2ms] 🇮🇹 [485.0ms +/-3ms] shadowso(…)'
+  - '[627.5ms +/-0ms] 🇮🇹 [524.7ms +/-1ms] shadowso(…)'
+  - '[643.2ms +/-7ms] 🇮🇹 [493.2ms +/-43ms] shadows(…)'
+  - '[626.7ms +/-1ms] SHADOWSOCKS | @PulseConfigs (…)'
+  - '[629.5ms +/-8ms] SHADOWSOCKS | @PulseConfigs (…)'
   url: https://www.gstatic.com/generate_204
   interval: 600
 dns:
