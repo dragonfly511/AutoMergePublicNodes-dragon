@@ -1,14 +1,14 @@
 # 订阅源质量评分
 
-生成时间：2026-12-05 08:09:28
+生成时间：2026-12-05 20:48:05
 
 ## 摘要
 
 | 指标 | 值 |
 | --- | --- |
 | 已评分订阅源总数 | 90 |
-| 建议优先 | 3 |
-| 继续观察 | 87 |
+| 建议优先 | 2 |
+| 继续观察 | 88 |
 | 建议降权 | 0 |
 | 建议禁用 | 0 |
 
@@ -16,9 +16,8 @@
 
 | 订阅源 | 评分 | 建议 | 已测 | 通过 | 失败 | 通过率 | 解析数 | 连续死亡 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| dragon2 | 1.0 | prefer | 24 | 23 | 1 | 0.958 | 9934 | 0 |
-| dragon | 0.973 | prefer | 195 | 175 | 20 | 0.897 | 10000 | 0 |
-| mheidari-all | 0.853 | prefer | 20 | 16 | 4 | 0.8 | 14776 | 0 |
+| dragon | 0.919 | prefer | 178 | 150 | 28 | 0.843 | 10000 | 0 |
+| dragon2 | 0.758 | prefer | 203 | 138 | 65 | 0.68 | 10000 | 0 |
 
 ## 建议降权
 
@@ -32,36 +31,36 @@
 
 | 订阅源 | 评分 | 建议 | 已测 | 通过 | 失败 | 通过率 | 解析数 | 连续死亡 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| dragon2 | 1.0 | prefer | 24 | 23 | 1 | 0.958 | 9934 | 0 |
-| dragon | 0.973 | prefer | 195 | 175 | 20 | 0.897 | 10000 | 0 |
-| mheidari-all | 0.853 | prefer | 20 | 16 | 4 | 0.8 | 14776 | 0 |
-| dragon3 | 0.588 | observe | 9 | 9 | 0 | 1.0 | 100 | 0 |
-| ermaozi | 0.375 | observe | 3 | 3 | 0 | 1.0 | 428 | 0 |
-| xiaoji235-airport-v2ray-all | 0.335 | observe | 1 | 1 | 0 | 1.0 | 6752 | 0 |
-| tg-proxy_mtm | 0.267 | observe | 1 | 1 | 0 | 1.0 | 302 | 0 |
-| ripaojiedian-freenode | 0.256 | observe | 1 | 1 | 0 | 1.0 | 23 | 0 |
-| SoliSpirit-all | 0.255 | observe | 0 | 0 | 0 | None | 11912 | 0 |
+| dragon | 0.919 | prefer | 178 | 150 | 28 | 0.843 | 10000 | 0 |
+| dragon2 | 0.758 | prefer | 203 | 138 | 65 | 0.68 | 10000 | 0 |
+| mheidari-all | 0.679 | observe | 11 | 10 | 1 | 0.909 | 14828 | 0 |
+| SoliSpirit-all | 0.629 | observe | 8 | 8 | 0 | 1.0 | 12238 | 0 |
+| dragon3 | 0.553 | observe | 8 | 8 | 0 | 1.0 | 100 | 0 |
+| ermaozi-get_subscribe | 0.412 | observe | 4 | 4 | 0 | 1.0 | 311 | 0 |
+| tg-oneclickvpnkeys | 0.259 | observe | 1 | 1 | 0 | 1.0 | 108 | 0 |
 | Surfboard-tg-mixed | 0.255 | observe | 0 | 0 | 0 | None | 8216 | 0 |
-| barry-far-vless | 0.255 | observe | 0 | 0 | 0 | None | 5528 | 0 |
+| xiaoji235-airport-v2ray-all | 0.255 | observe | 0 | 0 | 0 | None | 6752 | 0 |
+| barry-far-vless | 0.255 | observe | 0 | 0 | 0 | None | 5534 | 0 |
 | Surfboard-tg-vless | 0.255 | observe | 0 | 0 | 0 | None | 5315 | 0 |
-| 10ium-ScrapeCategorize-Vless | 0.255 | observe | 0 | 0 | 0 | None | 4685 | 0 |
+| 10ium-ScrapeCategorize-Vless | 0.255 | observe | 0 | 0 | 0 | None | 4657 | 0 |
 | mahdibland-V2RayAggregator | 0.255 | observe | 0 | 0 | 0 | None | 4437 | 0 |
 | MatinGhanbari-all-sub | 0.255 | observe | 0 | 0 | 0 | None | 3998 | 0 |
 | ninja-vless | 0.247 | observe | 0 | 0 | 0 | None | 1791 | 0 |
-| Au1rxx-base64 | 0.244 | observe | 0 | 0 | 0 | None | 1731 | 0 |
-| Au1rxx-clash | 0.244 | observe | 0 | 0 | 0 | None | 1731 | 0 |
+| Au1rxx-base64 | 0.247 | observe | 0 | 0 | 0 | None | 1788 | 0 |
+| Au1rxx-clash | 0.247 | observe | 0 | 0 | 0 | None | 1788 | 0 |
 | moneyfly1-collectSub | 0.222 | observe | 0 | 0 | 0 | None | 1164 | 0 |
 | 10ium-HighSpeed | 0.209 | observe | 0 | 0 | 0 | None | 839 | 0 |
 | barry-far-Sub2 | 0.195 | observe | 0 | 0 | 0 | None | 498 | 0 |
-| barry-far-Sub1 | 0.195 | observe | 0 | 0 | 0 | None | 488 | 0 |
-| ermaozi-get_subscribe | 0.189 | observe | 0 | 0 | 0 | None | 352 | 0 |
+| barry-far-Sub1 | 0.195 | observe | 0 | 0 | 0 | None | 493 | 0 |
+| ermaozi | 0.19 | observe | 0 | 0 | 0 | None | 385 | 0 |
+| tg-proxy_mtm | 0.188 | observe | 0 | 0 | 0 | None | 315 | 0 |
 | tg-V2RAYProxy | 0.184 | observe | 0 | 0 | 0 | None | 217 | 0 |
 | ts-sf-Fly | 0.183 | observe | 0 | 0 | 0 | None | 201 | 0 |
 | MatinGhanbari-super-sub | 0.183 | observe | 0 | 0 | 0 | None | 200 | 0 |
 | tg-ConfigV2rayNG | 0.183 | observe | 0 | 0 | 0 | None | 200 | 0 |
 | tg-Farah_VPN | 0.183 | observe | 0 | 0 | 0 | None | 200 | 0 |
 | ts-sf | 0.183 | observe | 0 | 0 | 0 | None | 200 | 0 |
-| chromego_merge | 0.183 | observe | 0 | 0 | 0 | None | 196 | 0 |
+| tg-Outline_Vpn | 0.182 | observe | 0 | 0 | 0 | None | 185 | 0 |
 
 ## 综合后 30
 
@@ -84,8 +83,8 @@
 | tg-xroVPN | 0.175 | observe | 0 | 0 | 0 | None | 5 | 0 |
 | tonykong-base64 | 0.175 | observe | 0 | 0 | 0 | None | 5 | 0 |
 | tonykong-clash | 0.175 | observe | 0 | 0 | 0 | None | 5 | 0 |
+| Pawdroid | 0.175 | observe | 0 | 0 | 0 | None | 7 | 0 |
 | tg-BESTFORBEST66 | 0.175 | observe | 0 | 0 | 0 | None | 8 | 0 |
-| Pawdroid | 0.175 | observe | 0 | 0 | 0 | None | 11 | 0 |
 | tg-DarkVPNpro | 0.175 | observe | 0 | 0 | 0 | None | 11 | 0 |
 | tg-freeiranianv2rey | 0.175 | observe | 0 | 0 | 0 | None | 11 | 0 |
 | tg-vpnfail_vless | 0.175 | observe | 0 | 0 | 0 | None | 12 | 0 |
