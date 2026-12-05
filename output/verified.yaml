@@ -2,323 +2,226 @@ mixed-port: 7890
 allow-lan: false
 mode: rule
 proxies:
-- name: '[320.4ms +/-3ms] 🇺🇸 机场推荐:dafei.de 美国 107'
-  server: starlink-ft.251313.xyz
-  port: 443
-  type: hysteria2
-  password: https://xship.best
-  sni: xship.top
-  skip-cert-verify: true
-- name: '[377.8ms +/-2ms] 🇺🇸 [367.4ms +/-3ms] vless-20(…)'
-  server: 172.235.50.209
+- name: '[390.2ms +/-0ms] CF中转_1202151037'
+  server: 104.27.109.16
   port: 443
   type: vless
-  uuid: 1d53bb9d-5c26-4706-b067-a09df0d22578
+  uuid: 67ab86b7-69fb-41bf-8967-290cbd08f0ac
   udp: true
   tls: true
-  servername: itunes.apple.com
+  servername: jldmwa9cfrug7b03cr1vs.pages.dev
   skip-cert-verify: true
-  reality-opts:
-    public-key: eHN-Pl9ZQX_SHlIYSUWV-YF4BHDo2d2zKRC4FPF-HTU
-    short-id: 0c2ca327
-  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /ws
+    path: /vl/43gYvFJEPmUtPFSZ?ed=2560
     headers:
-      Host: itunes.apple.com
-- name: '[413.7ms +/-2ms] 🇺🇸 [378.5ms +/-1ms] vless-20(…)'
-  server: 172.235.32.253
-  port: 443
-  type: vless
-  uuid: 62fe4c8e-2620-478c-9c39-3d4e12848ff4
-  udp: true
-  tls: true
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  reality-opts:
-    public-key: r__vI0YVD9j6Fttsb4aZ0TwvUggV493v6GILKXWIZwA
-    short-id: ac184496
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: '[477.6ms +/-1ms] 🇯🇵 [536.2ms +/-2ms] vless-20(…)'
-  server: 139.162.91.137
-  port: 443
-  type: vless
-  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
-  udp: true
-  tls: true
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw
-    short-id: 0c0c806b
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: '[476.4ms +/-2ms] 🇯🇵 [545.5ms +/-1ms] vless-20(…)'
-  server: 172.105.197.24
-  port: 443
-  type: vless
-  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
-  udp: true
-  tls: true
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  reality-opts:
-    public-key: EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms
-    short-id: 772bef67
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: '[578.3ms +/-7ms] 🇮🇹 [481.2ms +/-3ms] shadowso(…)'
-  server: 202.50.253.99
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '[579.1ms +/-2ms] 🇮🇹 [524.7ms +/-1ms] shadowso(…)'
-  server: 202.50.253.45
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '[590.2ms +/-1ms] 🇮🇹 [484.6ms +/-2ms] shadowso(…)'
-  server: 202.50.253.63
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '[571.7ms +/-6ms] 🇮🇹 [485.0ms +/-3ms] shadowso(…)'
+      Host: jldmwa9cfrug7b03cr1vs.pages.dev
+- name: '[469.8ms +/-1ms] 🇮🇹 IT | SS | @mtproxy22_v2ra(…)'
   server: 202.50.253.90
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[598.1ms +/-1ms] 🇮🇹 [477.2ms +/-2ms] 🇮🇹'
-  server: 202.50.253.27
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '[518.8ms +/-1ms] 🇯🇵 [536.5ms +/-2ms] vless-20(…)'
-  server: 139.162.91.182
-  port: 443
-  type: vless
-  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
-  udp: true
-  tls: true
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  reality-opts:
-    public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
-    short-id: db1a5f5e
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: '[528.6ms +/-1ms] 🇯🇵 [626.8ms +/-2ms] vless-20(…)'
-  server: 139.162.91.247
-  port: 443
-  type: vless
-  uuid: 8cfdacf8-e781-42f0-9872-8d1d22469de5
-  udp: true
-  tls: true
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  reality-opts:
-    public-key: _gFFckW3h8hFfllawgec9U2PDBeLJeCK_Jgk1S5tgC8
-    short-id: 536d7739
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: '[581.1ms +/-1ms] SHADOWSOCKS | @PulseConfigs (…)'
+- name: '[465.0ms +/-2ms] 🇮🇹IT-202.50.253.54-0216'
   server: 202.50.253.54
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[590.6ms +/-1ms] SHADOWSOCKS | @PulseConfigs (…)'
-  server: 202.50.253.81
+- name: '[470.8ms +/-0ms] 🇮🇹IT-202.50.253.27-0214'
+  server: 202.50.253.27
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[664.2ms +/-61ms] 🇮🇹 [484.1ms +/-1ms] shadows(…)'
+- name: '[472.5ms +/-1ms] 🇮🇹IT-202.50.253.63-0217'
+  server: 202.50.253.63
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[471.6ms +/-2ms] 🇮🇹IT-202.50.253.36-0212'
   server: 202.50.253.36
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[621.8ms +/-139ms] 🇮🇹 [493.2ms +/-43ms] shado(…)'
+- name: '[468.6ms +/-0ms] 🇮🇹IT-202.50.253.99-0213'
+  server: 202.50.253.99
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[475.7ms +/-3ms] 🇮🇹IT-202.50.253.72-0207'
   server: 202.50.253.72
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[632.9ms +/-563ms] 🇮🇹 [480.8ms +/-1ms] shadow(…)'
+- name: '[478.4ms +/-1ms] 🇮🇹IT-202.50.253.45-0199'
+  server: 202.50.253.45
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[477.7ms +/-1ms] 🇮🇹IT-202.50.253.18-0210'
   server: 202.50.253.18
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[1247.8ms +/-34ms] 🔒'
-  server: 47.254.143.169
+- name: '[478.0ms +/-1ms] 🇮🇹IT-202.50.253.81-0190'
+  server: 202.50.253.81
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[807.8ms +/-38ms] 𔒰‎ ＳＥＧＡＲＯ'
+  server: starlink-ft.251313.xyz
+  port: 443
+  type: hysteria2
+  password: https://xship.best
+  sni: xship.top
+  skip-cert-verify: true
+- name: '[616.4ms +/-1ms] US'
+  server: 136.148.77.240
+  port: 443
+  type: vless
+  uuid: a9c9efca-446f-4802-a63a-a1f991111d4e
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 45.kiska.lol
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 0_FWbcTe6tvBuSZ7_7PrMaNmg44a8VxYRXPKjZuERwQ
+    short-id: a150dff4
+  client-fingerprint: firefox
+- name: '[396.7ms +/-1ms] 4Nika-ae8e837357'
+  server: 89.127.4.161
   port: 443
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
   udp: true
-- name: '[923.6ms +/-21ms] [🇩🇪'
-  server: 47.254.171.1
+- name: '[578.4ms +/-0ms] MTMVPN-211'
+  server: 56.228.1.76
+  port: 2080
+  type: vless
+  uuid: 4bf21c3c-b27c-457c-8dd3-41b32b13b011
+  udp: true
+  tls: true
+  servername: 56.228.1.76
+  skip-cert-verify: true
+- name: '[790.3ms +/-5ms] 4Kian-c39ea51a51'
+  server: er8u54dh.df6h451rh.xin
   port: 443
+  type: anytls
+  password: 2902c46c8493
+  sni: px.ads.linkedin.com
+  skip-cert-verify: true
+- name: '[1514.2ms +/-4ms] 🇮🇷'
+  server: netherlandemg.zeromusix.top
+  port: 6464
   type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  cipher: chacha20-ietf-poly1305
+  password: I2a_NSONeVOie_XwIv6nNs5aZrqFpGgM
   udp: true
-- name: '[542.7ms +/-6ms] 🇭🇰 香港 | HKG 5'
-  server: 5641sdds.df6h451rh.xin
+- name: '[876.2ms +/-13ms] 4Mohsen-0b4d31e19c'
+  server: a54ge.df6h451rh.xin
   port: 443
   type: anytls
   password: 0324fbc29561
-  sni: images.ctfassets.net
+  sni: docs.microsoft.com
   skip-cert-verify: true
-- name: '[716.4ms +/-0ms] ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN 3'
-  server: rtifgjdr.df6h451rh.xin
+- name: '[1038.8ms +/-67ms] 4FreeIran-101e0d22d1'
+  server: ibsdsf.df6h451rh.xin
   port: 443
   type: anytls
   password: 2902c46c8493
   sni: docs.microsoft.com
   skip-cert-verify: true
-- name: '[601.0ms +/-0ms] MTMVPN-102'
-  server: 2.26.178.167
-  port: 8443
-  type: trojan
-  password: Ucvfez2usNXtzswFbFKTNwgn00hnxnHz
-  sni: 2.26.178.167
-  skip-cert-verify: true
-  udp: true
-- name: '[1274.4ms +/-309ms] VLESS-1049ms-113'
-  server: 89.40.0.183
-  port: 443
-  type: vless
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  udp: true
-  tls: true
-  servername: bdc5a0t.lt3.h1clayd.click
-  skip-cert-verify: true
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: 0b7a02ad3ef5b4e3
-  client-fingerprint: chrome
 proxy-groups:
 - name: 🚀 Proxy
   type: select
   proxies:
   - ♻️ Auto
   - 其他
-  - '[320.4ms +/-3ms] 🇺🇸 机场推荐:dafei.de 美国 107'
-  - '[377.8ms +/-2ms] 🇺🇸 [367.4ms +/-3ms] vless-20(…)'
-  - '[413.7ms +/-2ms] 🇺🇸 [378.5ms +/-1ms] vless-20(…)'
-  - '[477.6ms +/-1ms] 🇯🇵 [536.2ms +/-2ms] vless-20(…)'
-  - '[476.4ms +/-2ms] 🇯🇵 [545.5ms +/-1ms] vless-20(…)'
-  - '[578.3ms +/-7ms] 🇮🇹 [481.2ms +/-3ms] shadowso(…)'
-  - '[579.1ms +/-2ms] 🇮🇹 [524.7ms +/-1ms] shadowso(…)'
-  - '[590.2ms +/-1ms] 🇮🇹 [484.6ms +/-2ms] shadowso(…)'
-  - '[571.7ms +/-6ms] 🇮🇹 [485.0ms +/-3ms] shadowso(…)'
-  - '[598.1ms +/-1ms] 🇮🇹 [477.2ms +/-2ms] 🇮🇹'
-  - '[518.8ms +/-1ms] 🇯🇵 [536.5ms +/-2ms] vless-20(…)'
-  - '[528.6ms +/-1ms] 🇯🇵 [626.8ms +/-2ms] vless-20(…)'
-  - '[581.1ms +/-1ms] SHADOWSOCKS | @PulseConfigs (…)'
-  - '[590.6ms +/-1ms] SHADOWSOCKS | @PulseConfigs (…)'
-  - '[664.2ms +/-61ms] 🇮🇹 [484.1ms +/-1ms] shadows(…)'
-  - '[621.8ms +/-139ms] 🇮🇹 [493.2ms +/-43ms] shado(…)'
-  - '[632.9ms +/-563ms] 🇮🇹 [480.8ms +/-1ms] shadow(…)'
-  - '[1247.8ms +/-34ms] 🔒'
-  - '[923.6ms +/-21ms] [🇩🇪'
-  - '[542.7ms +/-6ms] 🇭🇰 香港 | HKG 5'
-  - '[716.4ms +/-0ms] ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN 3'
-  - '[601.0ms +/-0ms] MTMVPN-102'
-  - '[1274.4ms +/-309ms] VLESS-1049ms-113'
+  - '[390.2ms +/-0ms] CF中转_1202151037'
+  - '[469.8ms +/-1ms] 🇮🇹 IT | SS | @mtproxy22_v2ra(…)'
+  - '[465.0ms +/-2ms] 🇮🇹IT-202.50.253.54-0216'
+  - '[470.8ms +/-0ms] 🇮🇹IT-202.50.253.27-0214'
+  - '[472.5ms +/-1ms] 🇮🇹IT-202.50.253.63-0217'
+  - '[471.6ms +/-2ms] 🇮🇹IT-202.50.253.36-0212'
+  - '[468.6ms +/-0ms] 🇮🇹IT-202.50.253.99-0213'
+  - '[475.7ms +/-3ms] 🇮🇹IT-202.50.253.72-0207'
+  - '[478.4ms +/-1ms] 🇮🇹IT-202.50.253.45-0199'
+  - '[477.7ms +/-1ms] 🇮🇹IT-202.50.253.18-0210'
+  - '[478.0ms +/-1ms] 🇮🇹IT-202.50.253.81-0190'
+  - '[807.8ms +/-38ms] 𔒰‎ ＳＥＧＡＲＯ'
+  - '[616.4ms +/-1ms] US'
+  - '[396.7ms +/-1ms] 4Nika-ae8e837357'
+  - '[578.4ms +/-0ms] MTMVPN-211'
+  - '[790.3ms +/-5ms] 4Kian-c39ea51a51'
+  - '[1514.2ms +/-4ms] 🇮🇷'
+  - '[876.2ms +/-13ms] 4Mohsen-0b4d31e19c'
+  - '[1038.8ms +/-67ms] 4FreeIran-101e0d22d1'
 - name: ♻️ Auto
   type: url-test
   proxies:
-  - '[320.4ms +/-3ms] 🇺🇸 机场推荐:dafei.de 美国 107'
-  - '[377.8ms +/-2ms] 🇺🇸 [367.4ms +/-3ms] vless-20(…)'
-  - '[413.7ms +/-2ms] 🇺🇸 [378.5ms +/-1ms] vless-20(…)'
-  - '[477.6ms +/-1ms] 🇯🇵 [536.2ms +/-2ms] vless-20(…)'
-  - '[476.4ms +/-2ms] 🇯🇵 [545.5ms +/-1ms] vless-20(…)'
-  - '[578.3ms +/-7ms] 🇮🇹 [481.2ms +/-3ms] shadowso(…)'
-  - '[579.1ms +/-2ms] 🇮🇹 [524.7ms +/-1ms] shadowso(…)'
-  - '[590.2ms +/-1ms] 🇮🇹 [484.6ms +/-2ms] shadowso(…)'
-  - '[571.7ms +/-6ms] 🇮🇹 [485.0ms +/-3ms] shadowso(…)'
-  - '[598.1ms +/-1ms] 🇮🇹 [477.2ms +/-2ms] 🇮🇹'
-  - '[518.8ms +/-1ms] 🇯🇵 [536.5ms +/-2ms] vless-20(…)'
-  - '[528.6ms +/-1ms] 🇯🇵 [626.8ms +/-2ms] vless-20(…)'
-  - '[581.1ms +/-1ms] SHADOWSOCKS | @PulseConfigs (…)'
-  - '[590.6ms +/-1ms] SHADOWSOCKS | @PulseConfigs (…)'
-  - '[664.2ms +/-61ms] 🇮🇹 [484.1ms +/-1ms] shadows(…)'
-  - '[621.8ms +/-139ms] 🇮🇹 [493.2ms +/-43ms] shado(…)'
-  - '[632.9ms +/-563ms] 🇮🇹 [480.8ms +/-1ms] shadow(…)'
-  - '[1247.8ms +/-34ms] 🔒'
-  - '[923.6ms +/-21ms] [🇩🇪'
-  - '[542.7ms +/-6ms] 🇭🇰 香港 | HKG 5'
-  - '[716.4ms +/-0ms] ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN 3'
-  - '[601.0ms +/-0ms] MTMVPN-102'
-  - '[1274.4ms +/-309ms] VLESS-1049ms-113'
+  - '[390.2ms +/-0ms] CF中转_1202151037'
+  - '[469.8ms +/-1ms] 🇮🇹 IT | SS | @mtproxy22_v2ra(…)'
+  - '[465.0ms +/-2ms] 🇮🇹IT-202.50.253.54-0216'
+  - '[470.8ms +/-0ms] 🇮🇹IT-202.50.253.27-0214'
+  - '[472.5ms +/-1ms] 🇮🇹IT-202.50.253.63-0217'
+  - '[471.6ms +/-2ms] 🇮🇹IT-202.50.253.36-0212'
+  - '[468.6ms +/-0ms] 🇮🇹IT-202.50.253.99-0213'
+  - '[475.7ms +/-3ms] 🇮🇹IT-202.50.253.72-0207'
+  - '[478.4ms +/-1ms] 🇮🇹IT-202.50.253.45-0199'
+  - '[477.7ms +/-1ms] 🇮🇹IT-202.50.253.18-0210'
+  - '[478.0ms +/-1ms] 🇮🇹IT-202.50.253.81-0190'
+  - '[807.8ms +/-38ms] 𔒰‎ ＳＥＧＡＲＯ'
+  - '[616.4ms +/-1ms] US'
+  - '[396.7ms +/-1ms] 4Nika-ae8e837357'
+  - '[578.4ms +/-0ms] MTMVPN-211'
+  - '[790.3ms +/-5ms] 4Kian-c39ea51a51'
+  - '[1514.2ms +/-4ms] 🇮🇷'
+  - '[876.2ms +/-13ms] 4Mohsen-0b4d31e19c'
+  - '[1038.8ms +/-67ms] 4FreeIran-101e0d22d1'
   url: https://www.gstatic.com/generate_204
   interval: 600
 - name: 其他
   type: url-test
   proxies:
-  - '[320.4ms +/-3ms] 🇺🇸 机场推荐:dafei.de 美国 107'
-  - '[377.8ms +/-2ms] 🇺🇸 [367.4ms +/-3ms] vless-20(…)'
-  - '[413.7ms +/-2ms] 🇺🇸 [378.5ms +/-1ms] vless-20(…)'
-  - '[477.6ms +/-1ms] 🇯🇵 [536.2ms +/-2ms] vless-20(…)'
-  - '[476.4ms +/-2ms] 🇯🇵 [545.5ms +/-1ms] vless-20(…)'
-  - '[578.3ms +/-7ms] 🇮🇹 [481.2ms +/-3ms] shadowso(…)'
-  - '[579.1ms +/-2ms] 🇮🇹 [524.7ms +/-1ms] shadowso(…)'
-  - '[590.2ms +/-1ms] 🇮🇹 [484.6ms +/-2ms] shadowso(…)'
-  - '[571.7ms +/-6ms] 🇮🇹 [485.0ms +/-3ms] shadowso(…)'
-  - '[598.1ms +/-1ms] 🇮🇹 [477.2ms +/-2ms] 🇮🇹'
-  - '[518.8ms +/-1ms] 🇯🇵 [536.5ms +/-2ms] vless-20(…)'
-  - '[528.6ms +/-1ms] 🇯🇵 [626.8ms +/-2ms] vless-20(…)'
-  - '[581.1ms +/-1ms] SHADOWSOCKS | @PulseConfigs (…)'
-  - '[590.6ms +/-1ms] SHADOWSOCKS | @PulseConfigs (…)'
-  - '[664.2ms +/-61ms] 🇮🇹 [484.1ms +/-1ms] shadows(…)'
-  - '[621.8ms +/-139ms] 🇮🇹 [493.2ms +/-43ms] shado(…)'
-  - '[632.9ms +/-563ms] 🇮🇹 [480.8ms +/-1ms] shadow(…)'
-  - '[1247.8ms +/-34ms] 🔒'
-  - '[923.6ms +/-21ms] [🇩🇪'
-  - '[542.7ms +/-6ms] 🇭🇰 香港 | HKG 5'
-  - '[716.4ms +/-0ms] ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN 3'
-  - '[601.0ms +/-0ms] MTMVPN-102'
-  - '[1274.4ms +/-309ms] VLESS-1049ms-113'
+  - '[390.2ms +/-0ms] CF中转_1202151037'
+  - '[469.8ms +/-1ms] 🇮🇹 IT | SS | @mtproxy22_v2ra(…)'
+  - '[465.0ms +/-2ms] 🇮🇹IT-202.50.253.54-0216'
+  - '[470.8ms +/-0ms] 🇮🇹IT-202.50.253.27-0214'
+  - '[472.5ms +/-1ms] 🇮🇹IT-202.50.253.63-0217'
+  - '[471.6ms +/-2ms] 🇮🇹IT-202.50.253.36-0212'
+  - '[468.6ms +/-0ms] 🇮🇹IT-202.50.253.99-0213'
+  - '[475.7ms +/-3ms] 🇮🇹IT-202.50.253.72-0207'
+  - '[478.4ms +/-1ms] 🇮🇹IT-202.50.253.45-0199'
+  - '[477.7ms +/-1ms] 🇮🇹IT-202.50.253.18-0210'
+  - '[478.0ms +/-1ms] 🇮🇹IT-202.50.253.81-0190'
+  - '[807.8ms +/-38ms] 𔒰‎ ＳＥＧＡＲＯ'
+  - '[616.4ms +/-1ms] US'
+  - '[396.7ms +/-1ms] 4Nika-ae8e837357'
+  - '[578.4ms +/-0ms] MTMVPN-211'
+  - '[790.3ms +/-5ms] 4Kian-c39ea51a51'
+  - '[1514.2ms +/-4ms] 🇮🇷'
+  - '[876.2ms +/-13ms] 4Mohsen-0b4d31e19c'
+  - '[1038.8ms +/-67ms] 4FreeIran-101e0d22d1'
   url: https://www.gstatic.com/generate_204
   interval: 600
 dns:
