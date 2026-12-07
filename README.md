@@ -60,16 +60,16 @@ https://raw.githubusercontent.com/LeilaoMi/AutoMergePublicNodes-Optimized/data/o
 
 | 指标 | 数值 |
 | --- | --- |
-| 更新时间 | 2026-12-07 04:48（北京时间） |
+| 更新时间 | 2026-12-07 16:41（北京时间） |
 | 订阅源（可用/总数） | 88/110 |
-| 原始节点 → 去重后 | 99448 → 34332 |
-| 送入测试 → 探活通过 → 真测通过 | 3000 → 296 → 215 |
-| 国内可达 / 不可达 / 未知 | 19 / 191 / 5 |
-| 国内检查缓存命中 | 11 |
-| **verified 输出** | 19 |
-| **global 输出** | 219 |
-| all 全量池 | 34332 |
-| 本轮耗时 | 261.1 秒 |
+| 原始节点 → 去重后 | 99706 → 33624 |
+| 送入测试 → 探活通过 → 真测通过 | 3000 → 343 → 271 |
+| 国内可达 / 不可达 / 未知 | 13 / 257 / 1 |
+| 国内检查缓存命中 | 152 |
+| **verified 输出** | 13 |
+| **global 输出** | 273 |
+| all 全量池 | 33624 |
+| 本轮耗时 | 270.7 秒 |
 
 > 输出保护：无。完整报告见 `output/health_report.md`、`output/stats.json`。
 
@@ -77,21 +77,21 @@ https://raw.githubusercontent.com/LeilaoMi/AutoMergePublicNodes-Optimized/data/o
 
 | 评分 | 协议 | 延迟(ms) | 来源 |
 | --- | --- | --- | --- |
-| 94.26 | shadowsocks | 284.7 | dragon |
-| 93.82 | shadowsocks | 260.9 | dragon |
-| 92.83 | shadowsocks | 261.5 | dragon |
-| 92.51 | shadowsocks | 245.7 | dragon |
-| 91.87 | shadowsocks | 291.3 | dragon |
+| 83.57 | shadowsocks | 241.9 | dragon |
+| 82.88 | shadowsocks | 282.1 | dragon |
+| 82.86 | shadowsocks | 260.2 | dragon |
+| 82.47 | shadowsocks | 285.6 | dragon |
+| 82.35 | shadowsocks | 260.9 | dragon |
 
 ### Top 来源质量
 
 | 来源 | 评分 | 测试数 | 建议 |
 | --- | --- | --- | --- |
-| Surfboard-tg-mixed | 0.853 | 20 | prefer |
-| dragon | 0.849 | 236 | prefer |
-| mheidari-all | 0.529 | 7 | observe |
-| dragon2 | 0.302 | 25 | observe |
-| ermaozi-get_subscribe | 0.284 | 3 | observe |
+| dragon | 0.886 | 322 | prefer |
+| dragon2 | 0.474 | 10 | observe |
+| ermaozi | 0.458 | 5 | observe |
+| dragon3 | 0.404 | 4 | observe |
+| mheidari-all | 0.335 | 1 | observe |
 
 <!-- AUTONODES_STATS_END -->
 

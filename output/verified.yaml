@@ -2,236 +2,150 @@ mixed-port: 7890
 allow-lan: false
 mode: rule
 proxies:
-- name: '[634.6ms +/-1ms] 🇮🇹IT-202.50.253.36-0177'
-  server: 202.50.253.36
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '[628.6ms +/-2ms] 🇮🇹IT-202.50.253.90-0175'
-  server: 202.50.253.90
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '[643.8ms +/-1ms] 🇮🇹IT-202.50.253.81-0202'
-  server: 202.50.253.81
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '[642.8ms +/-2ms] 🇮🇹IT-202.50.253.72-0198'
+- name: '[481.9ms +/-0ms] 🇮🇹IT-202.50.253.72-0155'
   server: 202.50.253.72
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[639.7ms +/-4ms] 🇮🇹IT-202.50.253.99-0186'
+- name: '[303.2ms +/-8ms] US'
+  server: 84.32.54.215
+  port: 443
+  type: hysteria2
+  password: ed27e986-9002-4e0a-aa2a-4e278afa4ebc
+  sni: hy-us-102-154.w-mebel.pro
+  skip-cert-verify: true
+- name: '[481.1ms +/-0ms] 🇮🇹IT-202.50.253.99-0138'
   server: 202.50.253.99
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[643.3ms +/-7ms] 🇮🇹IT-202.50.253.63-0195'
-  server: 202.50.253.63
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '[642.3ms +/-10ms] 🇮🇹IT-202.50.253.27-0191'
-  server: 202.50.253.27
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '[645.0ms +/-0ms] 🇮🇹IT-202.50.253.18-0183'
+- name: '[480.5ms +/-0ms] 🇮🇹IT-202.50.253.18-0160'
   server: 202.50.253.18
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[578.8ms +/-2ms] 🇩🇪'
-  server: 2.27.41.111
-  port: 443
-  type: hysteria2
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  sni: de.alderfield.apruxdomain.xyz
-  skip-cert-verify: true
-- name: '[425.6ms +/-5ms] US'
-  server: content.plumstatic.com
-  port: 443
-  type: vless
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-  udp: true
-  tls: true
-  servername: content.plumstatic.com
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: content.plumstatic.com
-- name: '[518.8ms +/-2ms] 🇹🇼6@exclavevpn'
-  server: 111.247.41.5
-  port: 443
-  type: anytls
-  password: 2902c46c8493
-  sni: 111.247.41.5
-  skip-cert-verify: true
-- name: '[717.1ms +/-2ms] 4Kian-5e044d3c09'
-  server: ip5.934618.xyz
-  port: 23550
-  type: anytls
-  password: dongtaiwang.com
-  sni: ip5.934618.xyz
-  skip-cert-verify: true
-- name: '[1646.7ms +/-8ms] Germany'
-  server: 47.254.143.169
-  port: 443
+- name: '[474.6ms +/-2ms] 🇮🇹IT-202.50.253.90-0146'
+  server: 202.50.253.90
+  port: 19999
   type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[667.0ms +/-28ms] @V2rayNGVPN'
-  server: 89.127.3.124
+- name: '[481.3ms +/-0ms] 🇮🇹IT-202.50.253.81-0233'
+  server: 202.50.253.81
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[493.9ms +/-1ms] 🇮🇹IT-202.50.253.63-0231'
+  server: 202.50.253.63
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[494.6ms +/-11ms] 🇮🇹IT-202.50.253.36-0140'
+  server: 202.50.253.36
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[516.1ms +/-9ms] 🇮🇹IT-202.50.253.27-0139'
+  server: 202.50.253.27
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[457.0ms +/-10ms] 🇩🇪 [510.0ms +/-3ms] shadows(…)'
+  server: 107.151.141.97
   port: 443
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
   password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
   udp: true
-- name: '[618.4ms +/-8ms] @WallWeb'
-  server: 184.107.141.234
-  port: 443
-  type: vless
-  uuid: 34828cb8-369c-4aae-8814-24c2e4e60559
+- name: '[483.0ms +/-1ms] 🇮🇹IT-202.50.253.45-0225'
+  server: 202.50.253.45
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  servername: wallweb-3482-web-9ec8daf9.hosted.cumin.dev
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: wallweb-3482-web-9ec8daf9.hosted.cumin.dev
-- name: '[1155.2ms +/-1ms] 🇺🇸 美国 | USA 11'
-  server: signal.lovehk.xyz
-  port: 443
-  type: anytls
-  password: 2f21df75-07dd-4205-a040-d2a56fe82be2
-  sni: signal.lovehk.xyz
-  skip-cert-verify: true
-- name: '[828.6ms +/-22ms] AhmadV2ray'
-  server: 177.202.92.11
-  port: 443
-  type: trojan
-  password: M8Y-wBehs9poN-tL7BZyjntoarpZWHfW
-  sni: nltroja1.cryposikel.ru
-  skip-cert-verify: true
+- name: '[488.9ms +/-1ms] 🇮🇹IT-202.50.253.54-0137'
+  server: 202.50.253.54
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  network: ws
-  ws-opts:
-    path: /trojan
-    headers: {}
-- name: '[1194.3ms +/-14ms] 🇭🇰_HK_香港_IPV4'
-  server: 5641sdds.df6h451rh.xin
+- name: '[800.6ms +/-146ms] v2go | 🇦🇪 AE | SS | 292'
+  server: 89.125.151.127
   port: 443
-  type: anytls
-  password: 0324fbc29561
-  sni: images.ctfassets.net
-  skip-cert-verify: true
-- name: '[807.3ms +/-1ms] @WallWeb'
-  server: 172.67.143.104
-  port: 443
-  type: vless
-  uuid: 285c39ff-a58f-4bd3-b7c7-c1da44396081
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 2RXtncRmxOCPnNJvr9E2Ko
   udp: true
-  tls: true
-  servername: wallweb-285c.acq.lat
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: wallweb-285c.acq.lat
 proxy-groups:
 - name: 🚀 Proxy
   type: select
   proxies:
   - ♻️ Auto
   - 其他
-  - '[634.6ms +/-1ms] 🇮🇹IT-202.50.253.36-0177'
-  - '[628.6ms +/-2ms] 🇮🇹IT-202.50.253.90-0175'
-  - '[643.8ms +/-1ms] 🇮🇹IT-202.50.253.81-0202'
-  - '[642.8ms +/-2ms] 🇮🇹IT-202.50.253.72-0198'
-  - '[639.7ms +/-4ms] 🇮🇹IT-202.50.253.99-0186'
-  - '[643.3ms +/-7ms] 🇮🇹IT-202.50.253.63-0195'
-  - '[642.3ms +/-10ms] 🇮🇹IT-202.50.253.27-0191'
-  - '[645.0ms +/-0ms] 🇮🇹IT-202.50.253.18-0183'
-  - '[578.8ms +/-2ms] 🇩🇪'
-  - '[425.6ms +/-5ms] US'
-  - '[518.8ms +/-2ms] 🇹🇼6@exclavevpn'
-  - '[717.1ms +/-2ms] 4Kian-5e044d3c09'
-  - '[1646.7ms +/-8ms] Germany'
-  - '[667.0ms +/-28ms] @V2rayNGVPN'
-  - '[618.4ms +/-8ms] @WallWeb'
-  - '[1155.2ms +/-1ms] 🇺🇸 美国 | USA 11'
-  - '[828.6ms +/-22ms] AhmadV2ray'
-  - '[1194.3ms +/-14ms] 🇭🇰_HK_香港_IPV4'
-  - '[807.3ms +/-1ms] @WallWeb'
+  - '[481.9ms +/-0ms] 🇮🇹IT-202.50.253.72-0155'
+  - '[303.2ms +/-8ms] US'
+  - '[481.1ms +/-0ms] 🇮🇹IT-202.50.253.99-0138'
+  - '[480.5ms +/-0ms] 🇮🇹IT-202.50.253.18-0160'
+  - '[474.6ms +/-2ms] 🇮🇹IT-202.50.253.90-0146'
+  - '[481.3ms +/-0ms] 🇮🇹IT-202.50.253.81-0233'
+  - '[493.9ms +/-1ms] 🇮🇹IT-202.50.253.63-0231'
+  - '[494.6ms +/-11ms] 🇮🇹IT-202.50.253.36-0140'
+  - '[516.1ms +/-9ms] 🇮🇹IT-202.50.253.27-0139'
+  - '[457.0ms +/-10ms] 🇩🇪 [510.0ms +/-3ms] shadows(…)'
+  - '[483.0ms +/-1ms] 🇮🇹IT-202.50.253.45-0225'
+  - '[488.9ms +/-1ms] 🇮🇹IT-202.50.253.54-0137'
+  - '[800.6ms +/-146ms] v2go | 🇦🇪 AE | SS | 292'
 - name: ♻️ Auto
   type: url-test
   proxies:
-  - '[634.6ms +/-1ms] 🇮🇹IT-202.50.253.36-0177'
-  - '[628.6ms +/-2ms] 🇮🇹IT-202.50.253.90-0175'
-  - '[643.8ms +/-1ms] 🇮🇹IT-202.50.253.81-0202'
-  - '[642.8ms +/-2ms] 🇮🇹IT-202.50.253.72-0198'
-  - '[639.7ms +/-4ms] 🇮🇹IT-202.50.253.99-0186'
-  - '[643.3ms +/-7ms] 🇮🇹IT-202.50.253.63-0195'
-  - '[642.3ms +/-10ms] 🇮🇹IT-202.50.253.27-0191'
-  - '[645.0ms +/-0ms] 🇮🇹IT-202.50.253.18-0183'
-  - '[578.8ms +/-2ms] 🇩🇪'
-  - '[425.6ms +/-5ms] US'
-  - '[518.8ms +/-2ms] 🇹🇼6@exclavevpn'
-  - '[717.1ms +/-2ms] 4Kian-5e044d3c09'
-  - '[1646.7ms +/-8ms] Germany'
-  - '[667.0ms +/-28ms] @V2rayNGVPN'
-  - '[618.4ms +/-8ms] @WallWeb'
-  - '[1155.2ms +/-1ms] 🇺🇸 美国 | USA 11'
-  - '[828.6ms +/-22ms] AhmadV2ray'
-  - '[1194.3ms +/-14ms] 🇭🇰_HK_香港_IPV4'
-  - '[807.3ms +/-1ms] @WallWeb'
+  - '[481.9ms +/-0ms] 🇮🇹IT-202.50.253.72-0155'
+  - '[303.2ms +/-8ms] US'
+  - '[481.1ms +/-0ms] 🇮🇹IT-202.50.253.99-0138'
+  - '[480.5ms +/-0ms] 🇮🇹IT-202.50.253.18-0160'
+  - '[474.6ms +/-2ms] 🇮🇹IT-202.50.253.90-0146'
+  - '[481.3ms +/-0ms] 🇮🇹IT-202.50.253.81-0233'
+  - '[493.9ms +/-1ms] 🇮🇹IT-202.50.253.63-0231'
+  - '[494.6ms +/-11ms] 🇮🇹IT-202.50.253.36-0140'
+  - '[516.1ms +/-9ms] 🇮🇹IT-202.50.253.27-0139'
+  - '[457.0ms +/-10ms] 🇩🇪 [510.0ms +/-3ms] shadows(…)'
+  - '[483.0ms +/-1ms] 🇮🇹IT-202.50.253.45-0225'
+  - '[488.9ms +/-1ms] 🇮🇹IT-202.50.253.54-0137'
+  - '[800.6ms +/-146ms] v2go | 🇦🇪 AE | SS | 292'
   url: https://www.gstatic.com/generate_204
   interval: 600
 - name: 其他
   type: url-test
   proxies:
-  - '[634.6ms +/-1ms] 🇮🇹IT-202.50.253.36-0177'
-  - '[628.6ms +/-2ms] 🇮🇹IT-202.50.253.90-0175'
-  - '[643.8ms +/-1ms] 🇮🇹IT-202.50.253.81-0202'
-  - '[642.8ms +/-2ms] 🇮🇹IT-202.50.253.72-0198'
-  - '[639.7ms +/-4ms] 🇮🇹IT-202.50.253.99-0186'
-  - '[643.3ms +/-7ms] 🇮🇹IT-202.50.253.63-0195'
-  - '[642.3ms +/-10ms] 🇮🇹IT-202.50.253.27-0191'
-  - '[645.0ms +/-0ms] 🇮🇹IT-202.50.253.18-0183'
-  - '[578.8ms +/-2ms] 🇩🇪'
-  - '[425.6ms +/-5ms] US'
-  - '[518.8ms +/-2ms] 🇹🇼6@exclavevpn'
-  - '[717.1ms +/-2ms] 4Kian-5e044d3c09'
-  - '[1646.7ms +/-8ms] Germany'
-  - '[667.0ms +/-28ms] @V2rayNGVPN'
-  - '[618.4ms +/-8ms] @WallWeb'
-  - '[1155.2ms +/-1ms] 🇺🇸 美国 | USA 11'
-  - '[828.6ms +/-22ms] AhmadV2ray'
-  - '[1194.3ms +/-14ms] 🇭🇰_HK_香港_IPV4'
-  - '[807.3ms +/-1ms] @WallWeb'
+  - '[481.9ms +/-0ms] 🇮🇹IT-202.50.253.72-0155'
+  - '[303.2ms +/-8ms] US'
+  - '[481.1ms +/-0ms] 🇮🇹IT-202.50.253.99-0138'
+  - '[480.5ms +/-0ms] 🇮🇹IT-202.50.253.18-0160'
+  - '[474.6ms +/-2ms] 🇮🇹IT-202.50.253.90-0146'
+  - '[481.3ms +/-0ms] 🇮🇹IT-202.50.253.81-0233'
+  - '[493.9ms +/-1ms] 🇮🇹IT-202.50.253.63-0231'
+  - '[494.6ms +/-11ms] 🇮🇹IT-202.50.253.36-0140'
+  - '[516.1ms +/-9ms] 🇮🇹IT-202.50.253.27-0139'
+  - '[457.0ms +/-10ms] 🇩🇪 [510.0ms +/-3ms] shadows(…)'
+  - '[483.0ms +/-1ms] 🇮🇹IT-202.50.253.45-0225'
+  - '[488.9ms +/-1ms] 🇮🇹IT-202.50.253.54-0137'
+  - '[800.6ms +/-146ms] v2go | 🇦🇪 AE | SS | 292'
   url: https://www.gstatic.com/generate_204
   interval: 600
 dns:
