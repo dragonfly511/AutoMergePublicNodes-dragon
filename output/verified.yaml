@@ -2,31 +2,260 @@ mixed-port: 7890
 allow-lan: false
 mode: rule
 proxies:
-- name: '[230.4ms +/-4ms] 🇺🇸'
-  server: 179.254.186.152
-  port: 8443
-  type: hysteria2
-  password: 2c11e026-9a44-47f4-9232-712c7a5288ce
-  sni: portal-702s5.tokmods.top
+- name: '[373.3ms +/-1ms] 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]'
+  server: ld.235231.xyz
+  port: 443
+  type: vless
+  uuid: 65d3f9b3-d289-4a8e-9c87-90bba156de30
+  udp: true
+  tls: true
+  servername: ld.235231.xyz
   skip-cert-verify: true
-  obfs: salamander
-  obfs-password: QDubtywIPbBBrO05cbzysuqjcsQf66JE
-- name: '[632.4ms +/-1ms] 🇮🇹IT-202.50.253.63-0160'
-  server: 202.50.253.63
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  network: ws
+  ws-opts:
+    path: /fp=chrome
+    headers:
+      Host: ld.235231.xyz
+- name: '[290.6ms +/-2ms] vless-172.67.67.178'
+  server: 172.67.67.178
+  port: 443
+  type: vless
+  uuid: aebe5a70-0ca3-46ce-8208-8b5bab1346ce
   udp: true
-- name: '[631.8ms +/-2ms] 🇮🇹IT-202.50.253.90-0189'
-  server: 202.50.253.90
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  tls: true
+  servername: rAyAn-007.nAsTaRaN.DpDnS.OrG
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: rAyAn-007.nAsTaRaN.DpDnS.OrG
+- name: '[325.5ms +/-0ms] vless-104.24.30.89'
+  server: 104.24.30.89
+  port: 443
+  type: vless
+  uuid: aebe5a70-0ca3-46ce-8208-8b5bab1346ce
   udp: true
-- name: '[845.6ms +/-28ms] 🔒'
-  server: 162.159.152.118
+  tls: true
+  servername: rAyAn-007.nAsTaRaN.DpDnS.OrG
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: rayan-007.nastaran.dpdns.org
+- name: '[348.4ms +/-1ms] vless-104.17.80.176'
+  server: 104.17.80.176
+  port: 2087
+  type: vless
+  uuid: aebe5a70-0ca3-46ce-8208-8b5bab1346ce
+  udp: true
+  tls: true
+  servername: rayan-007.nastaran.dpdns.org
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /fp=chrome
+    headers:
+      Host: rayan-007.nastaran.dpdns.org
+- name: '[275.9ms +/-0ms] vless-104.24.31.89'
+  server: 104.24.31.89
+  port: 443
+  type: vless
+  uuid: aebe5a70-0ca3-46ce-8208-8b5bab1346ce
+  udp: true
+  tls: true
+  servername: rAyAn-007.nAsTaRaN.DpDnS.OrG
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: rayan-007.nastaran.dpdns.org
+- name: '[335.2ms +/-1ms] vless-8.47.69.6'
+  server: 8.47.69.6
+  port: 2083
+  type: vless
+  uuid: d342d11e-d424-4583-b36e-524ab1f0afa4
+  udp: true
+  tls: true
+  servername: newwk1.f1w.de5.net
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: newwk1.f1w.de5.net
+- name: '[374.3ms +/-1ms] 🔒'
+  server: 172.64.88.98
+  port: 443
+  type: vless
+  uuid: afa524de-2b93-4be9-b846-6bc88d8a2ce1
+  udp: true
+  tls: true
+  servername: 1v5Vp5jsQ611A5dsm.PAges.dEV
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vl/fbo164EXEqNcjQ9WdWcK?ed=2560
+    headers:
+      Host: 1v5Vp5jsQ611A5dsm.PAges.dEV
+- name: '[361.2ms +/-1ms] vless-204.138.145.163'
+  server: 204.138.145.163
+  port: 443
+  type: vless
+  uuid: 9e92bb57-2332-4c30-bb97-f269a94e53a3
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.microsoft.com
+  skip-cert-verify: true
+  reality-opts:
+    public-key: SkR5Vn9gdkPsr7MInaC9rkAaJz57VeGN4U2AgXaol0s
+    short-id: 296654cee8d6832e
+  client-fingerprint: chrome
+- name: '[358.3ms +/-2ms] 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]'
+  server: 104.18.41.145
+  port: 443
+  type: vless
+  uuid: 4d945644-69ab-47e0-98b3-d43a6313135d
+  udp: true
+  tls: true
+  servername: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vl/SaXqikbSPA3ImtmZKAFin?ed=2560
+    headers:
+      Host: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
+- name: '[360.2ms +/-1ms] 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]'
+  server: www.buydomains.com
+  port: 443
+  type: vless
+  uuid: 4d945644-69ab-47e0-98b3-d43a6313135d
+  udp: true
+  tls: true
+  servername: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vl/SaXqikbSPA3ImtmZKAFin?ed=2560fp=chrome
+    headers:
+      Host: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
+- name: '[349.2ms +/-3ms] 🇫🇷FR_14|312KB/s|M003-260806 (…)'
+  server: 172.67.128.201
+  port: 443
+  type: vless
+  uuid: 65d3f9b3-d289-4a8e-9c87-90bba156de30
+  udp: true
+  tls: true
+  servername: ld.235231.xyz
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: ld.235231.xyz
+- name: '[363.6ms +/-1ms] 🌐 Anycast-IP | 🇨🇦 🇩🇪 🇫🇮 | [BL]'
+  server: 104.21.77.142
+  port: 2096
+  type: vless
+  uuid: b9ede7a5-5b4b-4aee-ac37-2c307e587e47
+  udp: true
+  tls: true
+  servername: courses.mftplus.qzz.io
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /eyJqdW5rIjoidVkzQm1ROUg4dyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
+    headers:
+      Host: courses.mftplus.qzz.io
+- name: '[418.9ms +/-1ms] 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]'
+  server: 104.26.0.1
+  port: 443
+  type: vless
+  uuid: e56059f1-5a1a-4d0a-a2d0-58ecb4eb2f3f
+  udp: true
+  tls: true
+  servername: ezaccess-project-f62c30.pages.dev
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /eyJqdW5rIjoiZWlPODVjTnhnaSIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
+    headers:
+      Host: ezaccess-project-f62c30.pages.dev
+- name: '[375.5ms +/-0ms] 🌐 Anycast-IP | 🇨🇦 🇩🇪 🇫🇮 | [BL]'
+  server: 188.114.96.9
+  port: 443
+  type: vless
+  uuid: 2e305ebe-f6e6-4689-b32f-cd04ab5ff541
+  udp: true
+  tls: true
+  servername: idb8onmvbntuyt5t7t6cejfw8vlrb.pages.dev
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vl/9yvcoLdzdOXLUYfH7r5gwJhu1CHrj
+    headers:
+      Host: idb8onmvbntuyt5t7t6cejfw8vlrb.pages.dev
+- name: '[422.7ms +/-2ms] 🔒'
+  server: 172.66.44.124
+  port: 8443
+  type: vless
+  uuid: b2f2f9f2-1864-48ea-839b-22815faff1f1
+  udp: true
+  tls: true
+  servername: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
+- name: '[588.1ms +/-1ms] 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]'
+  server: 104.27.56.173
+  port: 443
+  type: vless
+  uuid: 50414e45-4c5f-5a45-5553-c67e6a7b76e9
+  udp: true
+  tls: true
+  servername: kwzu1yelu3ms.ouzrzee5u7rs.workers.dev
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/c67e6a7b76e9
+    headers:
+      Host: kwzu1yelu3ms.ouzrzee5u7rs.workers.dev
+- name: '[493.1ms +/-2ms] 🌐 Anycast-IP | 🇧🇪 🇨🇦 🇫🇮 | [BL]'
+  server: 172.67.134.136
+  port: 443
+  type: vless
+  uuid: fa45096d-bed0-ad80-c773-23c300000003
+  udp: true
+  tls: true
+  servername: xo3ubk-c97eql-n2d4a9.shoameni17.workers.dev
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xo3ubk-c97eql-n2d4a9.shoameni17.workers.dev
+- name: '[534.6ms +/-2ms] 🔒'
+  server: 104.24.154.5
+  port: 8443
+  type: vless
+  uuid: bc591bd5-3fc9-9f3e-b194-939100000004
+  udp: true
+  tls: true
+  servername: flow-turbo-727.deloy10120.workers.dev
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: flow-turbo-727.deloy10120.workers.dev
+- name: '[614.2ms +/-2ms] 🔒'
+  server: 104.17.145.145
   port: 2083
   type: vless
   uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
@@ -39,67 +268,360 @@ proxies:
     path: /
     headers:
       Host: site.check-looks.space
-- name: '[639.9ms +/-8ms] 🇮🇹IT-202.50.253.72-0166'
-  server: 202.50.253.72
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '[767.4ms +/-2ms] vless-172.67.160.188'
+  server: 172.67.160.188
+  port: 443
+  type: vless
+  uuid: 443b1e88-41fa-43bb-ff6c-982544254b74
   udp: true
-- name: '[650.4ms +/-5ms] 🇮🇹IT-202.50.253.99-0154'
-  server: 202.50.253.99
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  tls: true
+  servername: wandering-river-cd33.mramezanian1375.workers.dev
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /87fab74555d6e093
+    headers:
+      Host: wandering-river-cd33.mramezanian1375.workers.dev
+- name: '[570.3ms +/-3ms] 🔒'
+  server: 172.67.156.116
+  port: 2052
+  type: vless
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
   udp: true
-- name: '[651.1ms +/-6ms] 🇮🇹IT-202.50.253.36-0163'
-  server: 202.50.253.36
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  network: ws
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
+- name: '[580.2ms +/-1ms] 🇩🇪 Germany 1763'
+  server: 172.67.146.84
+  port: 2052
+  type: vless
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
   udp: true
-- name: '[652.8ms +/-12ms] 🇮🇹IT-202.50.253.27-0171'
-  server: 202.50.253.27
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  network: ws
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
+- name: '[597.9ms +/-0ms] 🇩🇪 Germany 1757'
+  server: 172.64.150.43
+  port: 2052
+  type: vless
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
   udp: true
-- name: '[642.4ms +/-0ms] 🇮🇹IT-202.50.253.54-0162'
-  server: 202.50.253.54
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  network: ws
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
+- name: '[833.3ms +/-7ms] vless-104.21.14.228'
+  server: 104.21.14.228
+  port: 443
+  type: vless
+  uuid: 443b1e88-41fa-43bb-ff6c-982544254b74
   udp: true
-- name: '[638.3ms +/-3ms] 🇮🇹IT-202.50.253.45-0158'
-  server: 202.50.253.45
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  tls: true
+  servername: wandering-river-cd33.mramezanian1375.workers.dev
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /87fab74555d6e093
+    headers:
+      Host: wandering-river-cd33.mramezanian1375.workers.dev
+- name: '[740.6ms +/-13ms] [✅]'
+  server: 172.64.150.13
+  port: 2083
+  type: vless
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   udp: true
-- name: '[637.0ms +/-1ms] 🇮🇹IT-202.50.253.81-0156'
-  server: 202.50.253.81
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  tls: true
+  servername: site.check-looks.space
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: '[716.0ms +/-74ms] [✅]'
+  server: 104.24.9.103
+  port: 2083
+  type: vless
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   udp: true
-- name: '[640.0ms +/-3ms] 🇮🇹IT-202.50.253.18-0161'
-  server: 202.50.253.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  tls: true
+  servername: site.check-looks.space
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: '[811.3ms +/-1ms] 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]'
+  server: 172.67.209.13
+  port: 443
+  type: vless
+  uuid: fa45096d-bed0-ad80-c773-23c30000001b
   udp: true
-- name: '[597.5ms +/-7ms] 🇹🇼 🇨🇳 台湾 | TWN'
+  tls: true
+  servername: xo3ubk-c97eql-n2d4a9.shoameni17.workers.dev
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /sync
+    headers:
+      Host: xo3ubk-c97eql-n2d4a9.shoameni17.workers.dev
+- name: '[837.6ms +/-1ms] Telegram---PLANB_NET---PLANB(…)'
+  server: 104.20.5.93
+  port: 443
+  type: vless
+  uuid: fa8bf33c-5684-499d-a793-83cadaa213c5
+  udp: true
+  tls: true
+  servername: dkt9xnol9qmo.k67412042.workers.dev
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /stream/NV_CORE/83cadaa213c5?ed
+    headers:
+      Host: dkt9xnol9qmo.k67412042.workers.dev
+- name: '[506.1ms +/-0ms] @ConfigV2RayNG'
+  server: 103.17.203.156
+  port: 443
+  type: vless
+  uuid: 696a23e6-12b3-43e6-bdfe-e5c0a9d21242
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: pl01.stillgrid.net
+  skip-cert-verify: true
+  reality-opts:
+    public-key: qTqup8CcM30uUD6WZItyftJnC_BF7R8HGGTjlWRXHSo
+    short-id: 54e6b22bb76580ce
+  client-fingerprint: chrome
+- name: '[614.7ms +/-0ms] @filembad'
+  server: 144.31.129.48
+  port: 443
+  type: vless
+  uuid: 991a2857-4944-42d7-b5da-cd62e102efee
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: fi1.s812331.shop
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE
+    short-id: e5853a24e1dcb789
+  client-fingerprint: chrome
+- name: '[601.0ms +/-2ms] @meliproxyy'
+  server: 172.67.150.10
+  port: 2087
+  type: vless
+  uuid: 80d271f3-0cae-464a-878a-fd338fb43e1b
+  udp: true
+  tls: true
+  servername: cdn.va3lsho.cv
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /ws-v8k3m9
+    headers:
+      Host: cdn.va3lsho.cv
+- name: '[555.6ms +/-1ms] 🇸🇨SC-🚀@VPNine1'
+  server: 196.240.125.236
+  port: 8443
+  type: vless
+  uuid: 4a677799-92e2-41bf-88be-b84edfe2820a
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: api-v1-6b182f95.sirius.com.de
+  skip-cert-verify: true
+- name: '[384.5ms +/-0ms] ⚡06'
+  server: 129.146.117.3
+  port: 50356
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: FdakiR5H54XrsrIIsbv3hbBrjW2H19OBOU5Ge+3NBWE=
+  udp: true
+- name: '[1087.6ms +/-0ms] vless-109.120.155.155'
+  server: 109.120.155.155
+  port: 444
+  type: vless
+  uuid: c325206e-0f0c-4472-9d76-43e9b9b2ef63
+  udp: true
+  tls: true
+  servername: bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev
+- name: '[435.3ms +/-1ms] 4Sarina-5a8a81622b'
+  server: 162.159.228.255
+  port: 443
+  type: vless
+  uuid: b135a1e0-ebdb-4d46-b3fa-bd1e78580244
+  udp: true
+  tls: true
+  servername: wjwkhoaftdgrt8qus.mp8pmwdgwf3sdapasouszjobjr57nrxxgtx9n.workers.dev
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: wjwkhoaftdgrt8qus.mp8pmwdgwf3sdapasouszjobjr57nrxxgtx9n.workers.dev
+- name: '[418.2ms +/-5ms] 4Nika-6f19f057c9'
+  server: de.masikvpn.lol
+  port: 443
+  type: hysteria2
+  password: 9ee33b58-056f-403a-bca7-4949d8fd0e36
+  sni: buketmoi.online
+  skip-cert-verify: true
+- name: '[784.5ms +/-6ms] 🔵@chillguy_vpn'
+  server: 172.67.203.51
+  port: 443
+  type: vless
+  uuid: 50414e45-4c5f-5a45-5553-9e1ac30cd7dd
+  udp: true
+  tls: true
+  servername: 0czr0xeduuns.klzgveeoumws.workers.dev
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/9e1ac30cd7dd
+    headers:
+      Host: 0czr0xeduuns.klzgveeoumws.workers.dev
+- name: '[496.2ms +/-1ms] vless-2130501879'
+  server: 222.167.237.236
+  port: 443
+  type: vless
+  uuid: c8e7e1f9-64b3-41bf-a3f8-43bf297137b5
+  udp: true
+  tls: true
+  servername: tansy-crest.cdn.cachefleet.com
+  skip-cert-verify: true
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 3fa1cdac1830d911
+- name: '[834.8ms +/-2ms] [951.6ms +/-3ms] 🇹�'
   server: rtifgjdr.df6h451rh.xin
   port: 443
   type: anytls
   password: 2902c46c8493
+  sni: docs.microsoft.com
+  skip-cert-verify: true
+- name: '[550.3ms +/-1ms] 4Nika-286c7b09d7'
+  server: 5.10.247.181
+  port: 2053
+  type: vless
+  uuid: 50414e45-4c5f-5a45-5553-5d832e3578a6
+  udp: true
+  tls: true
+  servername: fjzkrgecucts.qoz558elut0s.workers.dev
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/5d832e3578a6
+    headers:
+      Host: fjzkrgecucts.qoz558elut0s.workers.dev
+- name: '[546.9ms +/-2ms] vless-2137621338'
+  server: 191.223.39.194
+  port: 443
+  type: vless
+  uuid: 9b8257a5-78d3-47af-9aeb-e7c187fead82
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.17173.com
+  skip-cert-verify: true
+  reality-opts:
+    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
+    short-id: c6b71ca78e0b8edf
+  client-fingerprint: chrome
+- name: '[451.0ms +/-0ms] shadowsocks-2134499195'
+  server: 13.38.64.168
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  udp: true
+- name: '[454.5ms +/-2ms] shadowsocks-2134498431'
+  server: 13.36.234.143
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  udp: true
+- name: '[710.6ms +/-329ms] KR'
+  server: 54.180.202.251
+  port: 443
+  type: hysteria2
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: '[704.7ms +/-39ms] vless-2137621340'
+  server: 104.192.82.19
+  port: 443
+  type: vless
+  uuid: c3c288a1-ab2f-4dd5-bd62-a94b21280752
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.17173.com
+  skip-cert-verify: true
+  reality-opts:
+    public-key: k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M
+    short-id: 664f6c2dcbea3b3d
+  client-fingerprint: chrome
+- name: '[866.7ms +/-1ms] 4FreeIran-6ee27a9abc'
+  server: 104.24.181.93
+  port: 8443
+  type: vless
+  uuid: 50414e45-4c5f-5a45-5553-02f655f579ee
+  udp: true
+  tls: true
+  servername: swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/02f655f579ee
+    headers:
+      Host: swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev
+- name: '[812.3ms +/-1ms] 4Sarina-e64139e8b0'
+  server: 77.232.140.7
+  port: 443
+  type: vless
+  uuid: 50414e45-4c5f-5a45-5553-5a447647929f
+  udp: true
+  tls: true
+  servername: bbz1x6eau6gs.88bahpu62r.workers.dev
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/5a447647929ffp=chrome
+    headers:
+      Host: bbz1x6eau6gs.88bahpu62r.workers.dev
+- name: '[887.2ms +/-157ms] 4Nika-02899603ca'
+  server: 172.67.177.146
+  port: 8443
+  type: vless
+  uuid: 50414e45-4c5f-5a45-5553-02f655f579ee
+  udp: true
+  tls: true
+  servername: swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/02f655f579ee
+    headers:
+      Host: swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev
+- name: '[1054.6ms +/-120ms] TW'
+  server: a54ge.df6h451rh.xin
+  port: 443
+  type: anytls
+  password: 0324fbc29561
   sni: docs.microsoft.com
   skip-cert-verify: true
 proxy-groups:
@@ -108,53 +630,161 @@ proxy-groups:
   proxies:
   - ♻️ Auto
   - 其他
-  - '[230.4ms +/-4ms] 🇺🇸'
-  - '[632.4ms +/-1ms] 🇮🇹IT-202.50.253.63-0160'
-  - '[631.8ms +/-2ms] 🇮🇹IT-202.50.253.90-0189'
-  - '[845.6ms +/-28ms] 🔒'
-  - '[639.9ms +/-8ms] 🇮🇹IT-202.50.253.72-0166'
-  - '[650.4ms +/-5ms] 🇮🇹IT-202.50.253.99-0154'
-  - '[651.1ms +/-6ms] 🇮🇹IT-202.50.253.36-0163'
-  - '[652.8ms +/-12ms] 🇮🇹IT-202.50.253.27-0171'
-  - '[642.4ms +/-0ms] 🇮🇹IT-202.50.253.54-0162'
-  - '[638.3ms +/-3ms] 🇮🇹IT-202.50.253.45-0158'
-  - '[637.0ms +/-1ms] 🇮🇹IT-202.50.253.81-0156'
-  - '[640.0ms +/-3ms] 🇮🇹IT-202.50.253.18-0161'
-  - '[597.5ms +/-7ms] 🇹🇼 🇨🇳 台湾 | TWN'
+  - '[373.3ms +/-1ms] 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]'
+  - '[290.6ms +/-2ms] vless-172.67.67.178'
+  - '[325.5ms +/-0ms] vless-104.24.30.89'
+  - '[348.4ms +/-1ms] vless-104.17.80.176'
+  - '[275.9ms +/-0ms] vless-104.24.31.89'
+  - '[335.2ms +/-1ms] vless-8.47.69.6'
+  - '[374.3ms +/-1ms] 🔒'
+  - '[361.2ms +/-1ms] vless-204.138.145.163'
+  - '[358.3ms +/-2ms] 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]'
+  - '[360.2ms +/-1ms] 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]'
+  - '[349.2ms +/-3ms] 🇫🇷FR_14|312KB/s|M003-260806 (…)'
+  - '[363.6ms +/-1ms] 🌐 Anycast-IP | 🇨🇦 🇩🇪 🇫🇮 | [BL]'
+  - '[418.9ms +/-1ms] 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]'
+  - '[375.5ms +/-0ms] 🌐 Anycast-IP | 🇨🇦 🇩🇪 🇫🇮 | [BL]'
+  - '[422.7ms +/-2ms] 🔒'
+  - '[588.1ms +/-1ms] 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]'
+  - '[493.1ms +/-2ms] 🌐 Anycast-IP | 🇧🇪 🇨🇦 🇫🇮 | [BL]'
+  - '[534.6ms +/-2ms] 🔒'
+  - '[614.2ms +/-2ms] 🔒'
+  - '[767.4ms +/-2ms] vless-172.67.160.188'
+  - '[570.3ms +/-3ms] 🔒'
+  - '[580.2ms +/-1ms] 🇩🇪 Germany 1763'
+  - '[597.9ms +/-0ms] 🇩🇪 Germany 1757'
+  - '[833.3ms +/-7ms] vless-104.21.14.228'
+  - '[740.6ms +/-13ms] [✅]'
+  - '[716.0ms +/-74ms] [✅]'
+  - '[811.3ms +/-1ms] 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]'
+  - '[837.6ms +/-1ms] Telegram---PLANB_NET---PLANB(…)'
+  - '[506.1ms +/-0ms] @ConfigV2RayNG'
+  - '[614.7ms +/-0ms] @filembad'
+  - '[601.0ms +/-2ms] @meliproxyy'
+  - '[555.6ms +/-1ms] 🇸🇨SC-🚀@VPNine1'
+  - '[384.5ms +/-0ms] ⚡06'
+  - '[1087.6ms +/-0ms] vless-109.120.155.155'
+  - '[435.3ms +/-1ms] 4Sarina-5a8a81622b'
+  - '[418.2ms +/-5ms] 4Nika-6f19f057c9'
+  - '[784.5ms +/-6ms] 🔵@chillguy_vpn'
+  - '[496.2ms +/-1ms] vless-2130501879'
+  - '[834.8ms +/-2ms] [951.6ms +/-3ms] 🇹�'
+  - '[550.3ms +/-1ms] 4Nika-286c7b09d7'
+  - '[546.9ms +/-2ms] vless-2137621338'
+  - '[451.0ms +/-0ms] shadowsocks-2134499195'
+  - '[454.5ms +/-2ms] shadowsocks-2134498431'
+  - '[710.6ms +/-329ms] KR'
+  - '[704.7ms +/-39ms] vless-2137621340'
+  - '[866.7ms +/-1ms] 4FreeIran-6ee27a9abc'
+  - '[812.3ms +/-1ms] 4Sarina-e64139e8b0'
+  - '[887.2ms +/-157ms] 4Nika-02899603ca'
+  - '[1054.6ms +/-120ms] TW'
 - name: ♻️ Auto
   type: url-test
   proxies:
-  - '[230.4ms +/-4ms] 🇺🇸'
-  - '[632.4ms +/-1ms] 🇮🇹IT-202.50.253.63-0160'
-  - '[631.8ms +/-2ms] 🇮🇹IT-202.50.253.90-0189'
-  - '[845.6ms +/-28ms] 🔒'
-  - '[639.9ms +/-8ms] 🇮🇹IT-202.50.253.72-0166'
-  - '[650.4ms +/-5ms] 🇮🇹IT-202.50.253.99-0154'
-  - '[651.1ms +/-6ms] 🇮🇹IT-202.50.253.36-0163'
-  - '[652.8ms +/-12ms] 🇮🇹IT-202.50.253.27-0171'
-  - '[642.4ms +/-0ms] 🇮🇹IT-202.50.253.54-0162'
-  - '[638.3ms +/-3ms] 🇮🇹IT-202.50.253.45-0158'
-  - '[637.0ms +/-1ms] 🇮🇹IT-202.50.253.81-0156'
-  - '[640.0ms +/-3ms] 🇮🇹IT-202.50.253.18-0161'
-  - '[597.5ms +/-7ms] 🇹🇼 🇨🇳 台湾 | TWN'
+  - '[373.3ms +/-1ms] 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]'
+  - '[290.6ms +/-2ms] vless-172.67.67.178'
+  - '[325.5ms +/-0ms] vless-104.24.30.89'
+  - '[348.4ms +/-1ms] vless-104.17.80.176'
+  - '[275.9ms +/-0ms] vless-104.24.31.89'
+  - '[335.2ms +/-1ms] vless-8.47.69.6'
+  - '[374.3ms +/-1ms] 🔒'
+  - '[361.2ms +/-1ms] vless-204.138.145.163'
+  - '[358.3ms +/-2ms] 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]'
+  - '[360.2ms +/-1ms] 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]'
+  - '[349.2ms +/-3ms] 🇫🇷FR_14|312KB/s|M003-260806 (…)'
+  - '[363.6ms +/-1ms] 🌐 Anycast-IP | 🇨🇦 🇩🇪 🇫🇮 | [BL]'
+  - '[418.9ms +/-1ms] 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]'
+  - '[375.5ms +/-0ms] 🌐 Anycast-IP | 🇨🇦 🇩🇪 🇫🇮 | [BL]'
+  - '[422.7ms +/-2ms] 🔒'
+  - '[588.1ms +/-1ms] 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]'
+  - '[493.1ms +/-2ms] 🌐 Anycast-IP | 🇧🇪 🇨🇦 🇫🇮 | [BL]'
+  - '[534.6ms +/-2ms] 🔒'
+  - '[614.2ms +/-2ms] 🔒'
+  - '[767.4ms +/-2ms] vless-172.67.160.188'
+  - '[570.3ms +/-3ms] 🔒'
+  - '[580.2ms +/-1ms] 🇩🇪 Germany 1763'
+  - '[597.9ms +/-0ms] 🇩🇪 Germany 1757'
+  - '[833.3ms +/-7ms] vless-104.21.14.228'
+  - '[740.6ms +/-13ms] [✅]'
+  - '[716.0ms +/-74ms] [✅]'
+  - '[811.3ms +/-1ms] 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]'
+  - '[837.6ms +/-1ms] Telegram---PLANB_NET---PLANB(…)'
+  - '[506.1ms +/-0ms] @ConfigV2RayNG'
+  - '[614.7ms +/-0ms] @filembad'
+  - '[601.0ms +/-2ms] @meliproxyy'
+  - '[555.6ms +/-1ms] 🇸🇨SC-🚀@VPNine1'
+  - '[384.5ms +/-0ms] ⚡06'
+  - '[1087.6ms +/-0ms] vless-109.120.155.155'
+  - '[435.3ms +/-1ms] 4Sarina-5a8a81622b'
+  - '[418.2ms +/-5ms] 4Nika-6f19f057c9'
+  - '[784.5ms +/-6ms] 🔵@chillguy_vpn'
+  - '[496.2ms +/-1ms] vless-2130501879'
+  - '[834.8ms +/-2ms] [951.6ms +/-3ms] 🇹�'
+  - '[550.3ms +/-1ms] 4Nika-286c7b09d7'
+  - '[546.9ms +/-2ms] vless-2137621338'
+  - '[451.0ms +/-0ms] shadowsocks-2134499195'
+  - '[454.5ms +/-2ms] shadowsocks-2134498431'
+  - '[710.6ms +/-329ms] KR'
+  - '[704.7ms +/-39ms] vless-2137621340'
+  - '[866.7ms +/-1ms] 4FreeIran-6ee27a9abc'
+  - '[812.3ms +/-1ms] 4Sarina-e64139e8b0'
+  - '[887.2ms +/-157ms] 4Nika-02899603ca'
+  - '[1054.6ms +/-120ms] TW'
   url: https://www.gstatic.com/generate_204
   interval: 600
 - name: 其他
   type: url-test
   proxies:
-  - '[230.4ms +/-4ms] 🇺🇸'
-  - '[632.4ms +/-1ms] 🇮🇹IT-202.50.253.63-0160'
-  - '[631.8ms +/-2ms] 🇮🇹IT-202.50.253.90-0189'
-  - '[845.6ms +/-28ms] 🔒'
-  - '[639.9ms +/-8ms] 🇮🇹IT-202.50.253.72-0166'
-  - '[650.4ms +/-5ms] 🇮🇹IT-202.50.253.99-0154'
-  - '[651.1ms +/-6ms] 🇮🇹IT-202.50.253.36-0163'
-  - '[652.8ms +/-12ms] 🇮🇹IT-202.50.253.27-0171'
-  - '[642.4ms +/-0ms] 🇮🇹IT-202.50.253.54-0162'
-  - '[638.3ms +/-3ms] 🇮🇹IT-202.50.253.45-0158'
-  - '[637.0ms +/-1ms] 🇮🇹IT-202.50.253.81-0156'
-  - '[640.0ms +/-3ms] 🇮🇹IT-202.50.253.18-0161'
-  - '[597.5ms +/-7ms] 🇹🇼 🇨🇳 台湾 | TWN'
+  - '[373.3ms +/-1ms] 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]'
+  - '[290.6ms +/-2ms] vless-172.67.67.178'
+  - '[325.5ms +/-0ms] vless-104.24.30.89'
+  - '[348.4ms +/-1ms] vless-104.17.80.176'
+  - '[275.9ms +/-0ms] vless-104.24.31.89'
+  - '[335.2ms +/-1ms] vless-8.47.69.6'
+  - '[374.3ms +/-1ms] 🔒'
+  - '[361.2ms +/-1ms] vless-204.138.145.163'
+  - '[358.3ms +/-2ms] 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]'
+  - '[360.2ms +/-1ms] 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]'
+  - '[349.2ms +/-3ms] 🇫🇷FR_14|312KB/s|M003-260806 (…)'
+  - '[363.6ms +/-1ms] 🌐 Anycast-IP | 🇨🇦 🇩🇪 🇫🇮 | [BL]'
+  - '[418.9ms +/-1ms] 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]'
+  - '[375.5ms +/-0ms] 🌐 Anycast-IP | 🇨🇦 🇩🇪 🇫🇮 | [BL]'
+  - '[422.7ms +/-2ms] 🔒'
+  - '[588.1ms +/-1ms] 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]'
+  - '[493.1ms +/-2ms] 🌐 Anycast-IP | 🇧🇪 🇨🇦 🇫🇮 | [BL]'
+  - '[534.6ms +/-2ms] 🔒'
+  - '[614.2ms +/-2ms] 🔒'
+  - '[767.4ms +/-2ms] vless-172.67.160.188'
+  - '[570.3ms +/-3ms] 🔒'
+  - '[580.2ms +/-1ms] 🇩🇪 Germany 1763'
+  - '[597.9ms +/-0ms] 🇩🇪 Germany 1757'
+  - '[833.3ms +/-7ms] vless-104.21.14.228'
+  - '[740.6ms +/-13ms] [✅]'
+  - '[716.0ms +/-74ms] [✅]'
+  - '[811.3ms +/-1ms] 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL]'
+  - '[837.6ms +/-1ms] Telegram---PLANB_NET---PLANB(…)'
+  - '[506.1ms +/-0ms] @ConfigV2RayNG'
+  - '[614.7ms +/-0ms] @filembad'
+  - '[601.0ms +/-2ms] @meliproxyy'
+  - '[555.6ms +/-1ms] 🇸🇨SC-🚀@VPNine1'
+  - '[384.5ms +/-0ms] ⚡06'
+  - '[1087.6ms +/-0ms] vless-109.120.155.155'
+  - '[435.3ms +/-1ms] 4Sarina-5a8a81622b'
+  - '[418.2ms +/-5ms] 4Nika-6f19f057c9'
+  - '[784.5ms +/-6ms] 🔵@chillguy_vpn'
+  - '[496.2ms +/-1ms] vless-2130501879'
+  - '[834.8ms +/-2ms] [951.6ms +/-3ms] 🇹�'
+  - '[550.3ms +/-1ms] 4Nika-286c7b09d7'
+  - '[546.9ms +/-2ms] vless-2137621338'
+  - '[451.0ms +/-0ms] shadowsocks-2134499195'
+  - '[454.5ms +/-2ms] shadowsocks-2134498431'
+  - '[710.6ms +/-329ms] KR'
+  - '[704.7ms +/-39ms] vless-2137621340'
+  - '[866.7ms +/-1ms] 4FreeIran-6ee27a9abc'
+  - '[812.3ms +/-1ms] 4Sarina-e64139e8b0'
+  - '[887.2ms +/-157ms] 4Nika-02899603ca'
+  - '[1054.6ms +/-120ms] TW'
   url: https://www.gstatic.com/generate_204
   interval: 600
 dns:
